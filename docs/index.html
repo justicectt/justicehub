@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JusticeHub · 公開檔案目錄</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#192f40;background:#f5f7fa}
+*{box-sizing:border-box}
+body{max-width:920px;margin:auto;padding:0 22px}
+header,footer,.line,li{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0;border-bottom:1px solid #d5dfe5}
+strong{font-size:21px;letter-spacing:-.7px}
+b{color:#007564}
+a{color:#00685b;text-decoration:none}
+a:hover{text-decoration:underline}
+h1{font-size:clamp(29px,5vw,42px);letter-spacing:-1px;line-height:1.3;margin:38px 0 20px}
+input{width:100%;font:inherit;border:1px solid #bacbd4;border-radius:10px;padding:13px 15px;background:white}
+.line,footer{font-size:14px;color:#526978;margin:20px 0;flex-wrap:wrap}
+ul{padding:0;list-style:none}
+li{background:white;border:1px solid #dbe4ea;padding:16px; margin:9px 0;border-radius:12px}
+li a{font-weight:600;overflow-wrap:anywhere;flex:1}
+button{cursor:pointer;color:#00685b;border:1px solid #b4d9d1;background:#f4fcfa;border-radius:7px;font:inherit;font-size:14px;padding:8px 12px}
+button:hover{background:#dcf5ef}
+small{font:12px monospace;color:#536877}
+footer{border-top:1px solid #d5dfe5;padding:16px 0;margin-top:40px}
+@media(max-width:490px){li{padding:12px;gap:8px}li small{display:none}body{padding:0 16px}button{padding:8px}}
+</style>
+</head>
+<body>
+<header><strong>Justice<b>Hub</b></strong><a href="https://github.com/justicectt/justicehub/tree/main/docs">GitHub ↗</a></header>
+<main>
+<h1>公開檔案目錄</h1>
+<input id="search" type="search" placeholder="搜尋檔名、路徑或副檔名" aria-label="搜尋檔案">
+<div class="line"><span id="count" role="status">讀取中…</span><a href="./catalog.json">JSON 目錄 ↗</a></div>
+<ul id="list"></ul>
+</main>
+<footer><span id="time"></span><a href="./status.json">測試 JSON 直連</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+let files=[];
+function render(){
+  const key=el('search').value.trim().toLowerCase();
+  const matches=files.filter(p=>p.toLowerCase().includes(key));
+  el('count').textContent=matches.length+' 個檔案';
+  el('list').replaceChildren();
+  for(const path of matches){
+    const row=document.createElement('li'),link=document.createElement('a'),
+          type=document.createElement('small'),btn=document.createElement('button');
+    type.textContent=path.includes('.')?path.split('.').pop().toUpperCase():'FILE';
+    link.href='./'+path.split('/').map(encodeURIComponent).join('/');
+    link.textContent=path;
+    btn.textContent='複製網址';
+    btn.onclick=async()=>{
+      try{await navigator.clipboard.writeText(link.href);btn.textContent='已複製';
+           setTimeout(()=>btn.textContent='複製網址',1600)}
+      catch{window.prompt('複製檔案網址',link.href)}
+    };
+    row.append(type,link,btn);el('list').append(row);
+  }
+}
+fetch('./catalog.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
+  files=data.files.filter(path=>path!=='index.html'&&path!=='catalog.json');
+  el('time').textContent='目錄更新　'+new Date(data.generated_at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});
+  el('search').oninput=render;render();
+}).catch(()=>{el('count').textContent='目錄暫時無法讀取，請使用右上角 GitHub 連結。'});
+</script>
+</body>
+</html>

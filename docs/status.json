@@ -1,0 +1,6 @@
+{
+  "service": "justicehub",
+  "purpose": "public file access test",
+  "version": 1,
+  "message": "公開資料讀取成功"
+}
