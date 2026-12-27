@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "version": "0.1.0",
+    "rules": "2026-12-26",
+    "generated_at": "2026-12-28T02:22:56.021819+08:00",
+    "checked_at": "2026-12-27T21:55:38.320877+08:00",
+    "as_of": "2026-12-24",
+    "closed": true,
+    "issues": [],
+    "public_schema": "kite-1"
+  },
+  "market": {
+    "primary_index": "TWOII",
+    "cycle": "無風循環",
+    "weather": "無風",
+    "TWII": {
+      "latest": {
+        "date": "2026-12-24",
+        "cycle": "無風循環",
+        "weather": "陣風",
+        "bias_pct": -2.2883382196560276,
+        "previous_cycle": "無風循環",
+        "cycle_changed": false,
+        "cycle_since": "2026-12-23",
+        "cycle_days": 2,
+        "previous_weather": "無風",
+        "weather_changed": true,
+        "weather_since": "2026-12-24",
+        "weather_days": 1
+      },
+      "confirmed": {
+        "date": "2026-12-24",
+        "cycle": "無風循環",
+        "weather": "陣風",
+        "bias_pct": -2.2883382196560276,
+        "previous_cycle": "無風循環",
+        "cycle_changed": false,
+        "cycle_since": "2026-12-23",
+        "cycle_days": 2,
+        "previous_weather": "無風",
+        "weather_changed": true,
+        "weather_since": "2026-12-24",
+        "weather_days": 1
+      }
+    },
+    "TWOII": {
+      "latest": {
+        "date": "2026-12-24",
+        "cycle": "無風循環",
+        "weather": "無風",
+        "bias_pct": -3.566978451928038,
+        "previous_cycle": "無風循環",
+        "cycle_changed": false,
+        "cycle_since": "2026-12-23",
+        "cycle_days": 2,
+        "previous_weather": "無風",
+        "weather_changed": false,
+        "weather_since": "2026-12-23",
+        "weather_days": 2
+      },
+      "confirmed": {
+        "date": "2026-12-24",
+        "cycle": "無風循環",
+        "weather": "無風",
+        "bias_pct": -3.566978451928038,
+        "previous_cycle": "無風循環",
+        "cycle_changed": false,
+        "cycle_since": "2026-12-23",
+        "cycle_days": 2,
+        "previous_weather": "無風",
+        "weather_changed": false,
+        "weather_since": "2026-12-23",
+        "weather_days": 2
+      }
+    }
+  },
+  "portfolio": {
+    "summary": {
+      "stocks": 1,
+      "batches": 1,
+      "cost": 58660.0,
+      "market_value": 59310.0,
+      "unrealized_pnl": 650.0
+    },
+    "capital_pools": {
+      "S01": {
+        "limit": 300000,
+        "used": 0,
+        "available": 300000
+      },
+      "S02_S03": {
+        "limit": 700000,
+        "used": 58660.00000000001,
+        "available": 641340.0
+      }
+    }
+  },
+  "positions": [
+    {
+      "identity": {
+        "batch_id": "26678101",
+        "stock_id": "6781",
+        "stock_name": "AES-KY",
+        "strategy": "S03",
+        "strategy_version": "未定案",
+        "open_date": "2026-11-27",
+        "cycle": "無風循環",
+        "calendar_days": 27,
+        "sessions": 20,
+        "previous_month_direction": "down"
+      },
+      "holding": {
+        "qty": 90,
+        "avg_cost": 651.7777777777778,
+        "cost": 58660.0,
+        "cumulative_buy": 58660.0,
+        "buy_count": 3,
+        "sell_count": 0,
+        "realized_pnl": 0,
+        "last_buy": 598.0,
+        "max_return": 11.8902439024,
+        "min_return": -14.3879986362,
+        "market_value": 59310.0,
+        "unrealized_pnl": 650.0,
+        "return_pct": 1.1080804637,
+        "remaining_budget": 41340.0
+      },
+      "trades": [
+        {
+          "trade_datetime": "2026-11-27T10:31:00",
+          "status": "建倉",
+          "qty_before": 0,
+          "qty_change": 50,
+          "qty_after": 50,
+          "price": 656.0
+        },
+        {
+          "trade_datetime": "2026-12-03T12:32:00",
+          "status": "加碼",
+          "qty_before": 50,
+          "qty_change": 20,
+          "qty_after": 70,
+          "price": 695.0
+        },
+        {
+          "trade_datetime": "2026-12-11T10:54:58",
+          "status": "加碼",
+          "qty_before": 70,
+          "qty_change": 20,
+          "qty_after": 90,
+          "price": 598.0
+        }
+      ],
+      "signals": [
+        {
+          "batch_id": "26678101",
+          "first_date": "2026-11-30",
+          "action": "exit",
+          "origin": "replay",
+          "first_reasons": [
+            "monthly_macd_down"
+          ],
+          "reasons": [
+            "below_ma10",
+            "below_ma20",
+            "monthly_macd_down",
+            "weekly_lower"
+          ],
+          "target": 50,
+          "remaining": 90,
+          "executed_at": null,
+          "delay_sessions": 18,
+          "condition_active": true
+        }
+      ],
+      "data_quality": {
+        "issues": [],
+        "last_date": "2026-12-24",
+        "ambiguous_high_dates": []
+      },
+      "strategy_state": {
+        "finished": "2026-11-30",
+        "pullback": "2026-11-27",
+        "first_boundary": null,
+        "profit_activated": "2026-12-02"
+      },
+      "discipline": {
+        "pending": 1,
+        "warnings": [
+          "provisional_monthly_down"
+        ]
+      },
+      "conditions": {
+        "weekly_lower": false,
+        "last_buy_pct": 10.2006688963,
+        "add_zone": true,
+        "review_fields": [],
+        "review_add": false,
+        "below": {
+          "5": true,
+          "10": false,
+          "20": true,
+          "60": true,
+          "120": true,
+          "240": true
+        }
+      },
+      "take_profit": {
+        "activated": "2026-12-02",
+        "first": {
+          "below_ma20": "2026-12-02",
+          "below_ma10": "2026-12-07",
+          "weekly_lower": "2026-12-11"
+        }
+      },
+      "stop_loss": {
+        "confirmed": true,
+        "first": {
+          "monthly_macd_down": "2026-11-30",
+          "below_ma20": "2026-12-02",
+          "below_ma10": "2026-12-07",
+          "weekly_lower": "2026-12-11"
+        }
+      },
+      "technical": {
+        "daily_macd": [
+          {
+            "date": "2026-12-22",
+            "dif": -24.90646677031907,
+            "signal": -36.276778896666286,
+            "hist": 11.370312126347216,
+            "direction": "up",
+            "macd_ready": true,
+            "confirmed": true
+          },
+          {
+            "date": "2026-12-23",
+            "dif": -23.27644633263992,
+            "signal": -33.676712383861016,
+            "hist": 10.400266051221095,
+            "direction": "down",
+            "macd_ready": true,
+            "confirmed": true
+          },
+          {
+            "date": "2026-12-24",
+            "dif": -21.335245746621922,
+            "signal": -31.2084190564132,
+            "hist": 9.873173309791277,
+            "direction": "down",
+            "macd_ready": true,
+            "confirmed": true
+          }
+        ],
+        "weekly_macd": [
+          {
+            "date": "2026-12-11",
+            "dif": -118.68391497306561,
+            "signal": -83.41893259640645,
+            "hist": -35.26498237665916,
+            "direction": "up",
+            "macd_ready": true,
+            "confirmed": true
+          },
+          {
+            "date": "2026-12-18",
+            "dif": -119.53404509406346,
+            "signal": -90.64195509593785,
+            "hist": -28.892089998125613,
+            "direction": "up",
+            "macd_ready": true,
+            "confirmed": true
+          },
+          {
+            "date": "2026-12-24",
+            "dif": -118.8378901165654,
+            "signal": -96.28114210006336,
+            "hist": -22.55674801650204,
+            "direction": "up",
+            "macd_ready": true,
+            "confirmed": true
+          }
+        ],
+        "monthly_macd": [
+          {
+            "date": "2026-10-30",
+            "dif": 39.968390610216034,
+            "signal": 78.83813106333272,
+            "hist": -38.86974045311669,
+            "direction": "down",
+            "macd_ready": true,
+            "confirmed": true
+          },
+          {
+            "date": "2026-11-30",
+            "dif": 8.448369404679397,
+            "signal": 64.76017873160205,
+            "hist": -56.311809326922656,
+            "direction": "down",
+            "macd_ready": true,
+            "confirmed": true
+          },
+          {
+            "date": "2026-12-24",
+            "dif": -18.895788171221852,
+            "signal": 48.02898535103727,
+            "hist": -66.92477352225913,
+            "direction": "down",
+            "macd_ready": true,
+            "confirmed": false
+          }
+        ],
+        "moving_averages": {
+          "5": {
+            "value": 666.2,
+            "delta": -1.0,
+            "bias_pct": -1.0807565296,
+            "cost_pct": 2.212751449
+          },
+          "10": {
+            "value": 642.5,
+            "delta": 0.8999999999999773,
+            "bias_pct": 2.5680933852,
+            "cost_pct": -1.423457211
+          },
+          "20": {
+            "value": 660.35,
+            "delta": -0.4499999999999318,
+            "bias_pct": -0.204437041,
+            "cost_pct": 1.3152062734
+          },
+          "60": {
+            "value": 785.8833333333333,
+            "delta": -5.850000000000023,
+            "bias_pct": -16.14531419,
+            "cost_pct": 20.5753494715
+          },
+          "120": {
+            "value": 919.4254903157552,
+            "delta": -4.385367838541697,
+            "bias_pct": -28.3248064208,
+            "cost_pct": 41.0642586574
+          },
+          "240": {
+            "value": 1019.2570220947266,
+            "delta": -2.745962015787768,
+            "bias_pct": -35.3450615777,
+            "cost_pct": 56.3810637377
+          }
+        }
+      }
+    }
+  ],
+  "closed_batches": [
+    {
+      "identity": {
+        "batch_id": "26366101",
+        "stock_id": "3661",
+        "stock_name": "世芯-KY",
+        "strategy": "S01",
+        "strategy_version": "未定案",
+        "open_date": "2026-12-08",
+        "cycle": "循環交界",
+        "calendar_days": 3,
+        "sessions": 4
+      },
+      "holding": {
+        "qty": 0,
+        "avg_cost": null,
+        "cost": 0.0,
+        "cumulative_buy": 32920.0,
+        "buy_count": 1,
+        "sell_count": 1,
+        "realized_pnl": -2400.0,
+        "last_buy": 4115.0,
+        "market_value": 0,
+        "unrealized_pnl": 0
+      },
+      "trades": [
+        {
+          "trade_datetime": "2026-12-08T12:57:44",
+          "status": "建倉",
+          "qty_before": 0,
+          "qty_change": 8,
+          "qty_after": 8,
+          "price": 4115.0
+        },
+        {
+          "trade_datetime": "2026-12-11T10:55:59",
+          "status": "結算",
+          "qty_before": 8,
+          "qty_change": -8,
+          "qty_after": 0,
+          "price": 3815.0
+        }
+      ],
+      "signals": [],
+      "data_quality": {
+        "issues": [
+          "missing_history"
+        ],
+        "last_date": null
+      },
+      "strategy_state": {},
+      "discipline": {},
+      "conditions": {
+        "below": {}
+      },
+      "take_profit": {
+        "first": {}
+      },
+      "stop_loss": {
+        "first": {}
+      },
+      "technical": {
+        "daily_macd": [],
+        "weekly_macd": [],
+        "monthly_macd": [],
+        "moving_averages": {}
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "kind": "formal",
+      "batch_id": "26678101",
+      "first_date": "2026-11-30",
+      "action": "exit",
+      "origin": "replay",
+      "first_reasons": [
+        "monthly_macd_down"
+      ],
+      "reasons": [
+        "below_ma10",
+        "below_ma20",
+        "monthly_macd_down",
+        "weekly_lower"
+      ],
+      "target": 50,
+      "remaining": 90,
+      "executed_at": null,
+      "delay_sessions": 18,
+      "condition_active": true
+    },
+    {
+      "kind": "warning",
+      "batch_id": "26678101",
+      "reason": "provisional_monthly_down"
+    }
+  ],
+  "statistics": {
+    "closed": 1,
+    "transactions": 5
+  }
+}
