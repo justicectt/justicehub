@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>策略引擎｜運作監控</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f7f8;--panel:#fff;--text:#1e3543;--muted:#57707e;--line:#dce5e9;--green:#007866;--warn:#a36107;--bad:#b43737;--shadow:0 2px 12px #1e354309}
+@media(prefers-color-scheme:dark){:root{--bg:#121d23;--panel:#1e2c34;--text:#e1ecef;--muted:#aabfc7;--line:#34464e;--green:#74d1bc;--warn:#f0bc70;--bad:#ffa0a0;--shadow:none}}
+*{box-sizing:border-box}body{font:15px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--text);margin:0}main{max-width:940px;margin:auto;padding:22px 18px 42px}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:13px}.brand{font-weight:750;font-size:19px}.head{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:23px 0 14px}h1{font-size:clamp(25px,5vw,34px);margin:0}h2{font-size:17px;margin:0 0 12px}button{font:inherit;cursor:pointer;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:18px;margin:14px 0}.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:13px}.metric{padding:10px 12px;border:1px solid var(--line);border-radius:9px}.metric span{display:block;color:var(--muted);font-size:12px}.metric strong{font-size:26px;line-height:1.3;font-variant-numeric:tabular-nums}.badge{display:inline-block;padding:4px 10px;border-radius:22px;border:1px solid currentColor;font-weight:650;font-size:13px}.ok{color:var(--green)}.partial{color:var(--warn)}.error{color:var(--bad)}.muted{color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}dl{display:grid;grid-template-columns:max-content 1fr;gap:7px 16px;margin:16px 0 0}dt{color:var(--muted)}dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.links{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0} .links a{border:1px solid var(--line);padding:7px 11px;border-radius:8px;background:var(--panel)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{padding:10px 9px;text-align:left;border-bottom:1px solid var(--line)}th{font-weight:500;color:var(--muted);font-size:12px}td:last-child,th:last-child{text-align:right}#age{font-size:13px}.notice{font-size:13px;color:var(--muted);margin:8px 0 0}#error{color:var(--bad)}@media(max-width:550px){.summary{grid-template-columns:repeat(2,1fr)}.panel{padding:14px}dl{font-size:13px;gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header><a class="brand" href="../../">JusticeHub</a><a href="../../stock_market/">股價引擎監控 ↗</a></header>
+<div class="head"><h1>策略引擎運作監控</h1><button id="refresh">重新整理</button></div>
+<section class="panel">
+<div class="row"><h2>最近一次分析</h2><span id="state" class="badge muted">讀取中</span></div>
+<p id="error" role="status"></p>
+<div class="summary">
+<div class="metric"><span>持倉</span><strong id="positions">—</strong></div><div class="metric"><span>錯誤</span><strong id="errors">—</strong></div><div class="metric"><span>警告</span><strong id="warnings">—</strong></div><div class="metric"><span>策略提醒</span><strong id="advice_count">—</strong></div>
+</div>
+<dl><dt>分析時間</dt><dd id="generated">—</dd><dt>行情日期</dt><dd id="market_date">—</dd><dt>分析基準</dt><dd id="basis">—</dd><dt>引擎版本</dt><dd id="version">—</dd><dt>距上次分析</dt><dd id="age">—</dd></dl>
+<p class="notice">時間以 NAS 實際執行紀錄為準；開盤前或休市期間不會將前次資料冒充即時行情。</p>
+</section>
+<div class="links"><a href="./kite_result.json">策略結果 JSON</a><a href="./strategy_run.json">最新執行 JSON</a><a href="./run_history.json">執行歷史 JSON</a></div>
+<section class="panel"><div class="row"><h2>最近七日執行紀錄</h2><span id="count" class="muted"></span></div><div class="scroll"><table><thead><tr><th>分析時間（臺灣）</th><th>狀態</th><th>持倉</th><th>錯誤</th><th>警告</th><th>提醒</th></tr></thead><tbody id="history"></tbody></table></div><p class="notice">僅列發布器已觀察到的執行紀錄；詳細故障原因留在 NAS 私人日誌。</p></section>
+</main>
+<script>
+const el=id=>document.getElementById(id), fmt=x=>x?new Date(x).toLocaleString("zh-TW",{timeZone:"Asia/Taipei",hour12:false}):"—";
+const lbl={ok:"正常",partial:"部分異常",error:"失敗"}, basis={current_session:"當日行情",last_completed_session:"最近正式收盤",official_daily_close:"當日正式收盤"};
+const remote="https://raw.githubusercontent.com/justicectt/justicehub/main/docs/stock/kite/";
+async function load(name){let last;for(const url of [remote+name,"./"+name]){try{const r=await fetch(url+"?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);return await r.json()}catch(e){last=e}}throw last}
+let status=null;
+function age(){if(!status)return;const mins=Math.max(0,Math.floor((Date.now()-Date.parse(status.generated_at))/60000));el("age").textContent=mins<60?mins+" 分鐘":Math.floor(mins/60)+" 小時 "+mins%60+" 分鐘"}
+function renderStatus(s){if(!s||!lbl[s.run_status]||!Number.isFinite(Date.parse(s.generated_at)))throw Error("摘要格式無效");status=s;el("state").textContent=lbl[s.run_status];el("state").className="badge "+s.run_status;for(const k of ["positions","errors","warnings","advice_count"])el(k).textContent=s[k]??"—";el("generated").textContent=fmt(s.generated_at);el("market_date").textContent=s.market_data_date??"—";el("basis").textContent=basis[s.analysis_basis]??"—";el("version").textContent=s.engine_version??"—";age()}
+function renderHistory(h){const rows=Array.isArray(h.runs)?[...h.runs]:[];rows.sort((a,b)=>Date.parse(b.generated_at)-Date.parse(a.generated_at));el("count").textContent=rows.length+" 筆";el("history").replaceChildren();for(const r of rows){const tr=document.createElement("tr");for(const [i,x] of [fmt(r.generated_at),lbl[r.run_status]??r.run_status,r.positions??"—",r.errors??"—",r.warnings??"—",r.advice_count??"—"].entries()){const td=document.createElement("td");td.textContent=x;if(i===1&&lbl[r.run_status])td.className=r.run_status;tr.append(td)}el("history").append(tr)}}
+async function refresh(){el("refresh").disabled=true;el("error").textContent="";const [s,h]=await Promise.allSettled([load("strategy_run.json"),load("run_history.json")]);try{if(s.status!=="fulfilled")throw Error("最新摘要暫時無法讀取");renderStatus(s.value)}catch(e){el("error").textContent=e.message+"；請確認網路、GitHub 與更新時間。";el("state").textContent="讀取失敗";el("state").className="badge error"}if(h.status==="fulfilled")renderHistory(h.value);else el("count").textContent="歷史暫時無法讀取";el("refresh").disabled=false}
+el("refresh").onclick=refresh;refresh();setInterval(age,30000);setInterval(refresh,60000);
+</script>
+</body></html>
