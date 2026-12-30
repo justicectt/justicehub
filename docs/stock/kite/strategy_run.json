@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-30T09:38:24+08:00",
+  "run_status": "ok",
+  "is_test": false,
+  "input_mode": "sheet_csv",
+  "engine_version": "2.0.2",
+  "market_data_date": "2026-12-30",
+  "analysis_basis": "current_session",
+  "positions": 1,
+  "errors": 0,
+  "warnings": 0,
+  "advice_count": 3
+}
