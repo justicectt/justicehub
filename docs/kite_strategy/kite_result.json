@@ -3,9 +3,9 @@
     "schema_version": "2.0",
     "strategy_version": "2.0",
     "engine_version": "2.0.5",
-    "generated_at": "2026-12-31T10:15:15+08:00",
+    "generated_at": "2026-12-31T10:45:15+08:00",
     "config_version": "eb03a6c4bc2a6c9770febeb1a5e9bf28231c11af1186b34046289743dd0b9750",
-    "config_updated_at": "2026-12-31T10:15:15+08:00",
+    "config_updated_at": "2026-12-31T10:45:15+08:00",
     "config_timestamp_kind": "observed_at",
     "config_values": {
       "market": {
@@ -36,11 +36,11 @@
         "take_profit_pct": 20.0
       }
     },
-    "input_generated_at": "2026-12-31T10:15:15+08:00",
+    "input_generated_at": "2026-12-31T10:45:15+08:00",
     "run_status": "ok",
     "input_mode": "sheet_csv",
     "is_test": false,
-    "quote_as_of": "2026-12-31T10:15:05+08:00",
+    "quote_as_of": "2026-12-31T10:45:05+08:00",
     "market_data_date": "2026-12-31",
     "analysis_basis": "current_session",
     "quote_as_of_kind": "quote_captured_at"
@@ -53,21 +53,21 @@
       "quote": {
         "symbol": "IX0043",
         "trade_date": "2026-12-31",
-        "price": 302.38,
+        "price": 302.62,
         "open": 299.12,
-        "high": 302.6,
+        "high": 302.68,
         "low": 297.03,
         "previous_close": 299.96,
         "reference_price": null,
-        "change_pct": 0.81,
-        "captured_at": "2026-12-31T10:15:05+08:00",
-        "source_updated_at": 1798683300000000,
+        "change_pct": 0.89,
+        "captured_at": "2026-12-31T10:45:05+08:00",
+        "source_updated_at": 1798685100000000,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
-        "high_time": 1798683155000000,
+        "high_time": 1798683445000000,
         "low_time": 1798678835000000,
-        "close_time": 1798683300000000,
+        "close_time": 1798685100000000,
         "limit_down_price": null,
         "currently_limit_down": null,
         "hit_limit_down": null
@@ -75,64 +75,64 @@
       "technical": {
         "moving_averages": {
           "5": {
-            "value": 296.4359999999995,
+            "value": 296.4839999999996,
             "previous": 293.9479999999995,
             "direction": "up",
-            "delta": 2.4879999999999995,
-            "bias_pct": 2.005154569620582,
+            "delta": 2.536000000000058,
+            "bias_pct": 2.069588915422216,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:05+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "10": {
-            "value": 298.47100000000006,
+            "value": 298.495,
             "previous": 297.32500000000005,
             "direction": "up",
-            "delta": 1.146000000000015,
-            "bias_pct": 1.3096749767983917,
+            "delta": 1.169999999999959,
+            "bias_pct": 1.3819326956900468,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:05+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "20": {
-            "value": 299.69099999999986,
+            "value": 299.70299999999986,
             "previous": 300.1179999999998,
             "direction": "down",
-            "delta": -0.4269999999999641,
-            "bias_pct": 0.8972575085671952,
+            "delta": -0.4149999999999636,
+            "bias_pct": 0.9732968972616662,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:05+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "60": {
-            "value": 334.2391666666668,
+            "value": 334.24316666666675,
             "previous": 336.3150000000001,
             "direction": "down",
-            "delta": -2.075833333333321,
-            "bias_pct": -9.531847205219846,
+            "delta": -2.071833333333359,
+            "bias_pct": -9.461125856973418,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:05+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "120": {
-            "value": 364.7070833333331,
+            "value": 364.7090833333332,
             "previous": 365.6828333333332,
             "direction": "down",
-            "delta": -0.9757500000000618,
-            "bias_pct": -17.08962786345658,
+            "delta": -0.9737499999999955,
+            "bias_pct": -17.024276655206204,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:05+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "240": {
-            "value": 362.49645833333363,
+            "value": 362.49745833333355,
             "previous": 362.39500000000027,
             "direction": "up",
-            "delta": 0.10145833333336896,
-            "bias_pct": -16.58401260242205,
+            "delta": 0.10245833333328846,
+            "bias_pct": -16.5180353563399,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:05+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           }
         },
         "month_season_relation": "below",
@@ -169,29 +169,29 @@
               "samples": 1212,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:05+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-31",
               "period_end": "2026-12-31",
-              "dif": -5.182461059678474,
-              "signal": -7.503512240755049,
-              "histogram": 2.3210511810765757,
+              "dif": -5.16331576053318,
+              "signal": -7.499683180925991,
+              "histogram": 2.3363674203928104,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": null,
-              "delta": 0.2796541574550906,
+              "delta": 0.2949703967713253,
               "samples": 1213,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:05+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-31",
-          "live_histogram": 2.3210511810765757,
+          "live_histogram": 2.3363674203928104,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": 2.041397023621485,
@@ -233,29 +233,29 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:05+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-28",
               "period_end": "2026-12-31",
-              "dif": -23.867130152488016,
-              "signal": -15.111897568522533,
-              "histogram": -8.755232583965483,
+              "dif": -23.847984853342723,
+              "signal": -15.108068508693474,
+              "histogram": -8.739916344649249,
               "direction": "up",
               "color": "green",
               "expansion": "shrink",
               "flip": null,
-              "delta": 2.2436514023408716,
+              "delta": 2.2589676416571063,
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:05+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-28",
-          "live_histogram": -8.755232583965483,
+          "live_histogram": -8.739916344649249,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": -10.998883986306355,
@@ -297,29 +297,29 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:05+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-01",
               "period_end": "2026-12-31",
-              "dif": 27.65874009018296,
-              "signal": 32.252327763121755,
-              "histogram": -4.593587672938796,
+              "dif": 27.677885389328253,
+              "signal": 32.256156822950814,
+              "histogram": -4.578271433622561,
               "direction": "down",
               "color": "green",
               "expansion": "expand",
               "flip": "green",
-              "delta": -5.17111313728789,
+              "delta": -5.155796897971655,
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:05+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-01",
-          "live_histogram": -4.593587672938796,
+          "live_histogram": -4.578271433622561,
           "live_direction": "down",
           "live_weakening": true,
           "previous_histogram": 0.5775254643490939,
@@ -329,9 +329,9 @@
           "confirmed_weakening": true
         },
         "daily_kd": {
-          "k": 63.74432757786546,
-          "d": 61.16740579593832,
-          "rsv": 67.91296353049333,
+          "k": 63.98950073140516,
+          "d": 61.249130180451544,
+          "rsv": 68.64848299111242,
           "k_direction": "up",
           "d_direction": "up",
           "crossover": null,
@@ -347,7 +347,7 @@
           "current_decline": false
         }
       },
-      "bias_pct": 0.8972575085671952,
+      "bias_pct": 0.9732968972616662,
       "cycle": "交界",
       "wind": "強風",
       "previous_day": {
@@ -362,21 +362,21 @@
       "quote": {
         "symbol": "IX0001",
         "trade_date": "2026-12-31",
-        "price": 38804.67,
+        "price": 38865.57,
         "open": 38903.94,
         "high": 38903.94,
         "low": 38490.02,
         "previous_close": 39075.91,
         "reference_price": null,
-        "change_pct": -0.69,
-        "captured_at": "2026-12-31T10:15:04+08:00",
-        "source_updated_at": 1798683300000000,
+        "change_pct": -0.54,
+        "captured_at": "2026-12-31T10:45:04+08:00",
+        "source_updated_at": 1798685100000000,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
         "high_time": 1798678805000000,
         "low_time": 1798678845000000,
-        "close_time": 1798683300000000,
+        "close_time": 1798685100000000,
         "limit_down_price": null,
         "currently_limit_down": null,
         "hit_limit_down": null
@@ -384,64 +384,64 @@
       "technical": {
         "moving_averages": {
           "5": {
-            "value": 38513.07599999993,
+            "value": 38525.25599999993,
             "previous": 38206.36799999993,
             "direction": "up",
-            "delta": 306.7079999999987,
-            "bias_pct": 0.7571298641533275,
+            "delta": 318.887999999999,
+            "bias_pct": 0.8833529879725521,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:04+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "10": {
-            "value": 38472.93000000003,
+            "value": 38479.02000000003,
             "previous": 38279.115000000034,
             "direction": "up",
-            "delta": 193.81499999999505,
-            "bias_pct": 0.8622686132820467,
+            "delta": 199.90499999999884,
+            "bias_pct": 1.0045734012975593,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:04+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "20": {
-            "value": 38496.174499999965,
+            "value": 38499.21949999996,
             "previous": 38618.54149999996,
             "direction": "down",
-            "delta": -122.36699999999837,
-            "bias_pct": 0.8013666396904817,
+            "delta": -119.32200000000012,
+            "bias_pct": 0.9515790313620265,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:04+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "60": {
-            "value": 42013.724166666696,
+            "value": 42014.73916666669,
             "previous": 42174.9086666667,
             "direction": "down",
-            "delta": -161.18450000000303,
-            "bias_pct": -7.638109285281436,
+            "delta": -160.16950000001088,
+            "bias_pct": -7.495391448639888,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:04+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "120": {
-            "value": 43724.863416666616,
+            "value": 43725.370916666616,
             "previous": 43780.48374999995,
             "direction": "down",
-            "delta": -55.62033333333238,
-            "bias_pct": -11.25262158003949,
+            "delta": -55.112833333332674,
+            "bias_pct": -11.114373222650531,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:04+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           },
           "240": {
-            "value": 40677.059583333335,
+            "value": 40677.31333333334,
             "previous": 40637.66433333334,
             "direction": "up",
-            "delta": 39.39524999999412,
-            "bias_pct": -4.603060306012175,
+            "delta": 39.64899999999761,
+            "bias_pct": -4.453940501150777,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:04+08:00"
+            "updated_at": "2026-12-31T10:45:04+08:00"
           }
         },
         "month_season_relation": "below",
@@ -478,29 +478,29 @@
               "samples": 1212,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:04+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-31",
               "period_end": "2026-12-31",
-              "dif": -585.4126946968609,
-              "signal": -866.5801838353601,
-              "histogram": 281.16748913849926,
+              "dif": -580.5545750387391,
+              "signal": -865.6085599037358,
+              "histogram": 285.05398486499666,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": null,
-              "delta": 9.65300642764987,
+              "delta": 13.539502154147272,
               "samples": 1213,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:04+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-31",
-          "live_histogram": 281.16748913849926,
+          "live_histogram": 285.05398486499666,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": 271.5144827108494,
@@ -542,29 +542,29 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:04+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-28",
               "period_end": "2026-12-31",
-              "dif": -1074.538325687412,
-              "signal": -43.30879638404977,
-              "histogram": -1031.2295293033621,
+              "dif": -1069.6802060292903,
+              "signal": -42.33717245242542,
+              "histogram": -1027.3430335768649,
               "direction": "up",
               "color": "green",
               "expansion": "shrink",
               "flip": null,
-              "delta": 173.70661983618857,
+              "delta": 177.59311556268585,
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:04+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-28",
-          "live_histogram": -1031.2295293033621,
+          "live_histogram": -1027.3430335768649,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": -1204.9361491395507,
@@ -606,29 +606,29 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:04+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-01",
               "period_end": "2026-12-31",
-              "dif": 5706.322065143315,
-              "signal": 5516.121729299171,
-              "histogram": 190.2003358441434,
+              "dif": 5711.180184801437,
+              "signal": 5517.093353230795,
+              "histogram": 194.08683157064115,
               "direction": "down",
               "color": "red",
               "expansion": "shrink",
               "flip": null,
-              "delta": -611.6109735176624,
+              "delta": -607.7244777911646,
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:04+08:00",
+              "updated_at": "2026-12-31T10:45:04+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-01",
-          "live_histogram": 190.2003358441434,
+          "live_histogram": 194.08683157064115,
           "live_direction": "down",
           "live_weakening": true,
           "previous_histogram": 801.8113093618058,
@@ -638,9 +638,9 @@
           "confirmed_weakening": true
         },
         "daily_kd": {
-          "k": 70.35941769370032,
-          "d": 67.66049079268703,
-          "rsv": 66.1599479466702,
+          "k": 71.20072549216776,
+          "d": 67.94092672550951,
+          "rsv": 68.68387134207249,
           "k_direction": "down",
           "d_direction": "up",
           "crossover": null,
@@ -656,7 +656,7 @@
           "current_decline": false
         }
       },
-      "bias_pct": 0.8013666396904817,
+      "bias_pct": 0.9515790313620265,
       "cycle": "交界",
       "wind": "強風",
       "previous_day": {
@@ -733,7 +733,7 @@
       },
       {
         "date": "2026-12-31",
-        "bias_pct": 0.8972575085671952,
+        "bias_pct": 0.9732968972616662,
         "cycle": "交界",
         "wind": "強風",
         "confirmed": false
@@ -763,7 +763,7 @@
       },
       "holding": {
         "avg_cost": 909.0,
-        "return_pct": 4.62046204620461,
+        "return_pct": 1.4301430143014215,
         "tplus": 1,
         "calendar_days": 1,
         "buy_count": 1,
@@ -780,7 +780,7 @@
         "high_price_upper_bound": 959.0,
         "low_price_lower_bound": 904.0,
         "history_extrema_complete": true,
-        "profit_giveback_pp": 0.8800880088008833,
+        "profit_giveback_pp": 4.0704070407040716,
         "day_verified_low_return_pct": -0.5500550055005493,
         "day_low_return_lower_bound_pct": -0.5500550055005493
       },
@@ -790,27 +790,27 @@
           "price": 909.0,
           "amount": 4545.0,
           "change_from_previous_buy_pct": null,
-          "change_to_current_pct": 4.62046204620461
+          "change_to_current_pct": 1.4301430143014215
         }
       ],
       "quote": {
         "symbol": "2379",
         "trade_date": "2026-12-31",
-        "price": 951.0,
+        "price": 922.0,
         "open": 904.0,
         "high": 959.0,
         "low": 904.0,
         "previous_close": 917.0,
         "reference_price": 917.0,
-        "change_pct": 3.7077426390403456,
-        "captured_at": "2026-12-31T10:15:06+08:00",
-        "source_updated_at": 1798683305090866,
+        "change_pct": 0.5452562704471031,
+        "captured_at": "2026-12-31T10:45:05+08:00",
+        "source_updated_at": 1798685105067533,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
         "high_time": 1798683033962286,
         "low_time": 1798678804409317,
-        "close_time": 1798683303121255,
+        "close_time": 1798685102611800,
         "limit_down_price": 826.0,
         "currently_limit_down": false,
         "hit_limit_down": false
@@ -818,64 +818,64 @@
       "technical": {
         "moving_averages": {
           "5": {
-            "value": 899.6000000000009,
+            "value": 893.8000000000009,
             "previous": 880.6000000000009,
             "direction": "up",
-            "delta": 19.0,
-            "bias_pct": 5.713650511338253,
+            "delta": 13.199999999999932,
+            "bias_pct": 3.155068247930082,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:06+08:00"
+            "updated_at": "2026-12-31T10:45:05+08:00"
           },
           "10": {
-            "value": 836.0000000000022,
+            "value": 833.1000000000022,
             "previous": 807.8000000000022,
             "direction": "up",
-            "delta": 28.199999999999932,
-            "bias_pct": 13.75598086124372,
+            "delta": 25.299999999999955,
+            "bias_pct": 10.670987876605164,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:06+08:00"
+            "updated_at": "2026-12-31T10:45:05+08:00"
           },
           "20": {
-            "value": 759.2000000000002,
+            "value": 757.7500000000002,
             "previous": 748.1000000000001,
             "direction": "up",
-            "delta": 11.100000000000023,
-            "bias_pct": 25.26343519494201,
+            "delta": 9.650000000000091,
+            "bias_pct": 21.676014516661123,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:06+08:00"
+            "updated_at": "2026-12-31T10:45:05+08:00"
           },
           "60": {
-            "value": 751.1833333333336,
+            "value": 750.7000000000003,
             "previous": 747.9000000000002,
             "direction": "up",
-            "delta": 3.2833333333334167,
-            "bias_pct": 26.600252934259228,
+            "delta": 2.800000000000068,
+            "bias_pct": 22.818702544291945,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:06+08:00"
+            "updated_at": "2026-12-31T10:45:05+08:00"
           },
           "120": {
-            "value": 733.9326666666677,
+            "value": 733.691000000001,
             "previous": 732.2525833333344,
             "direction": "up",
-            "delta": 1.6800833333333003,
-            "bias_pct": 29.575919316849042,
+            "delta": 1.438416666666626,
+            "bias_pct": 25.6659820005968,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:06+08:00"
+            "updated_at": "2026-12-31T10:45:05+08:00"
           },
           "240": {
-            "value": 637.851125,
+            "value": 637.7302916666667,
             "previous": 635.8502083333334,
             "direction": "up",
-            "delta": 2.000916666666626,
-            "bias_pct": 49.0943517580219,
+            "delta": 1.8800833333333458,
+            "bias_pct": 44.57522436176158,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:06+08:00"
+            "updated_at": "2026-12-31T10:45:05+08:00"
           }
         },
         "month_season_relation": "above",
@@ -912,31 +912,31 @@
               "samples": 1212,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:06+08:00",
+              "updated_at": "2026-12-31T10:45:05+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-31",
               "period_end": "2026-12-31",
-              "dif": 52.73783648808876,
-              "signal": 25.824591616437658,
-              "histogram": 26.913244871651102,
-              "direction": "up",
+              "dif": 50.42444617469857,
+              "signal": 25.36191355375962,
+              "histogram": 25.062532620938953,
+              "direction": "down",
               "color": "red",
-              "expansion": "expand",
+              "expansion": "shrink",
               "flip": null,
-              "delta": 0.7225298356613159,
+              "delta": -1.1281824150508335,
               "samples": 1213,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:06+08:00",
+              "updated_at": "2026-12-31T10:45:05+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-31",
-          "live_histogram": 26.913244871651102,
-          "live_direction": "up",
-          "live_weakening": false,
+          "live_histogram": 25.062532620938953,
+          "live_direction": "down",
+          "live_weakening": true,
           "previous_histogram": 26.190715035989786,
           "prior_histogram": 26.031509462105177,
           "confirmed_period": "2026-12-30",
@@ -976,29 +976,29 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:06+08:00",
+              "updated_at": "2026-12-31T10:45:05+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-28",
               "period_end": "2026-12-31",
-              "dif": 40.246531152005446,
-              "signal": 32.03699018676666,
-              "histogram": 8.209540965238787,
+              "dif": 37.93314083861526,
+              "signal": 31.574312124088625,
+              "histogram": 6.358828714526634,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": "red",
-              "delta": 13.677668424362892,
+              "delta": 11.82695617365074,
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:06+08:00",
+              "updated_at": "2026-12-31T10:45:05+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-28",
-          "live_histogram": 8.209540965238787,
+          "live_histogram": 6.358828714526634,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": -5.468127459124105,
@@ -1040,29 +1040,29 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:06+08:00",
+              "updated_at": "2026-12-31T10:45:05+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-01",
               "period_end": "2026-12-31",
-              "dif": 95.9015642542829,
-              "signal": 62.276920876311046,
-              "histogram": 33.62464337797186,
+              "dif": 93.58817394089272,
+              "signal": 61.81424281363301,
+              "histogram": 31.773931127259708,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": null,
-              "delta": 9.560938125549832,
+              "delta": 7.710225874837683,
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:06+08:00",
+              "updated_at": "2026-12-31T10:45:05+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-01",
-          "live_histogram": 33.62464337797186,
+          "live_histogram": 31.773931127259708,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": 24.063705252422025,
@@ -1072,10 +1072,10 @@
           "confirmed_weakening": true
         },
         "daily_kd": {
-          "k": 91.83330055480558,
-          "d": 86.56270808716086,
-          "rsv": 97.15302491103203,
-          "k_direction": "up",
+          "k": 88.39320565563594,
+          "d": 85.41600978743764,
+          "rsv": 86.83274021352314,
+          "k_direction": "down",
           "d_direction": "up",
           "crossover": null,
           "sufficient": 1
@@ -1104,27 +1104,27 @@
       },
       "guard_positions": {
         "ma5": {
-          "price": 899.6000000000009,
-          "distance_from_cost_pct": -1.0341034103409363,
-          "distance_from_current_pct": 5.404837013669724,
-          "estimated_exit_return_pct": -1.0341034103409363,
-          "estimated_giveback_pp": 6.534653465346429,
+          "price": 893.8000000000009,
+          "distance_from_cost_pct": -1.6721672167215762,
+          "distance_from_current_pct": 3.0585683297179105,
+          "estimated_exit_return_pct": -1.6721672167215762,
+          "estimated_giveback_pp": 7.17271727172707,
           "below": false,
           "confirmed": false
         },
         "ma10": {
-          "price": 836.0000000000022,
-          "distance_from_cost_pct": -8.030803080307791,
-          "distance_from_current_pct": 12.092534174552876,
-          "estimated_exit_return_pct": -8.030803080307791,
-          "estimated_giveback_pp": 13.531353135313285,
+          "price": 833.1000000000022,
+          "distance_from_cost_pct": -8.349834983498106,
+          "distance_from_current_pct": 9.642082429500848,
+          "estimated_exit_return_pct": -8.349834983498106,
+          "estimated_giveback_pp": 13.8503850385036,
           "below": false,
           "confirmed": false
         },
         "previous_week_close": {
           "price": 830.0,
           "distance_from_cost_pct": -8.690869086908693,
-          "distance_from_current_pct": 12.723449001051526,
+          "distance_from_current_pct": 9.97830802603037,
           "estimated_exit_return_pct": -8.690869086908693,
           "estimated_giveback_pp": 14.191419141914185,
           "below": false,
@@ -1138,7 +1138,7 @@
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 4.62046204620461,
+            "observed": 1.4301430143014215,
             "reference": [
               -2.0,
               2.0
@@ -1146,19 +1146,19 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "loss_stop": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 4.62046204620461,
+            "observed": 1.4301430143014215,
             "reference": -7.0,
-            "delta": 11.62046204620461,
+            "delta": 8.430143014301422,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "loss_intraday_touch": {
             "met": false,
@@ -1170,19 +1170,19 @@
             "delta": 6.44994499449945,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma5": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 951.0,
-            "reference": 899.6000000000009,
-            "delta": 51.39999999999907,
+            "observed": 922.0,
+            "reference": 893.8000000000009,
+            "delta": 28.199999999999136,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "office": {
@@ -1191,36 +1191,36 @@
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 951.0,
-            "reference": 899.6000000000009,
-            "delta": 51.39999999999907,
+            "observed": 922.0,
+            "reference": 893.8000000000009,
+            "delta": 28.199999999999136,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma10": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 951.0,
-            "reference": 836.0000000000022,
-            "delta": 114.99999999999784,
+            "observed": 922.0,
+            "reference": 833.1000000000022,
+            "delta": 88.89999999999782,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "live_weekly_close_decline": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 951.0,
+            "observed": 922.0,
             "reference": 830.0,
-            "delta": 121.0,
+            "delta": 92.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": false,
@@ -1232,7 +1232,7 @@
             "delta": 127.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "profit_15_activated": {
             "met": false,
@@ -1244,19 +1244,19 @@
             "delta": -9.499449944994506,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "weekly_macd_weakening": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 8.209540965238787,
+            "observed": 6.358828714526634,
             "reference": -5.468127459124105,
-            "delta": 13.677668424362892,
+            "delta": 11.82695617365074,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "weekly_macd_exit": {
             "met": false,
@@ -1268,31 +1268,31 @@
             "delta": 9.480903670586297,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_ma5": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 1.0341034103409363,
+            "observed": 1.6721672167215762,
             "reference": 10.0,
-            "delta": -8.965896589659064,
+            "delta": -8.327832783278424,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_ma10": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 8.030803080307791,
+            "observed": 8.349834983498106,
             "reference": 10.0,
-            "delta": -1.9691969196922088,
+            "delta": -1.6501650165018944,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_previous_week_close": {
             "met": false,
@@ -1304,7 +1304,7 @@
             "delta": -1.3091309130913071,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         }
       },
@@ -1315,7 +1315,7 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T10:15:06+08:00",
+        "quote_as_of": "2026-12-31T10:45:05+08:00",
         "market_data_date": "2026-12-31",
         "analysis_basis": "current_session",
         "status": "ok"
@@ -1333,7 +1333,7 @@
       },
       "holding": {
         "avg_cost": 205.0,
-        "return_pct": 5.1219512195122,
+        "return_pct": 4.390243902439028,
         "tplus": 1,
         "calendar_days": 1,
         "buy_count": 1,
@@ -1350,7 +1350,7 @@
         "high_price_upper_bound": 223.5,
         "low_price_lower_bound": 198.5,
         "history_extrema_complete": true,
-        "profit_giveback_pp": 3.9024390243902474,
+        "profit_giveback_pp": 4.634146341463419,
         "day_verified_low_return_pct": -3.170731707317076,
         "day_low_return_lower_bound_pct": -3.170731707317076
       },
@@ -1360,27 +1360,27 @@
           "price": 205.0,
           "amount": 41000.0,
           "change_from_previous_buy_pct": null,
-          "change_to_current_pct": 5.1219512195122
+          "change_to_current_pct": 4.390243902439028
         }
       ],
       "quote": {
         "symbol": "2464",
         "trade_date": "2026-12-31",
-        "price": 215.5,
+        "price": 214.0,
         "open": 200.0,
         "high": 223.5,
         "low": 198.5,
         "previous_close": 203.5,
         "reference_price": 203.5,
-        "change_pct": 5.896805896805901,
-        "captured_at": "2026-12-31T10:15:07+08:00",
-        "source_updated_at": 1798683307081851,
+        "change_pct": 5.1597051597051635,
+        "captured_at": "2026-12-31T10:45:07+08:00",
+        "source_updated_at": 1798685106199138,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
         "high_time": 1798680564403370,
         "low_time": 1798678962207890,
-        "close_time": 1798683305780424,
+        "close_time": 1798685105447860,
         "limit_down_price": 183.5,
         "currently_limit_down": false,
         "hit_limit_down": false
@@ -1388,64 +1388,64 @@
       "technical": {
         "moving_averages": {
           "5": {
-            "value": 200.3,
+            "value": 200.0,
             "previous": 192.4,
             "direction": "up",
-            "delta": 7.900000000000006,
-            "bias_pct": 7.588617074388404,
+            "delta": 7.599999999999994,
+            "bias_pct": 7.000000000000006,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:07+08:00"
+            "updated_at": "2026-12-31T10:45:06+08:00"
           },
           "10": {
-            "value": 194.3000000000001,
+            "value": 194.1500000000001,
             "previous": 189.2000000000001,
             "direction": "up",
-            "delta": 5.099999999999994,
-            "bias_pct": 10.910962429233084,
+            "delta": 4.949999999999989,
+            "bias_pct": 10.224053566829717,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:07+08:00"
+            "updated_at": "2026-12-31T10:45:06+08:00"
           },
           "20": {
-            "value": 181.8,
+            "value": 181.72500000000002,
             "previous": 179.55,
             "direction": "up",
-            "delta": 2.25,
-            "bias_pct": 18.536853685368527,
+            "delta": 2.1750000000000114,
+            "bias_pct": 17.76035218049248,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:07+08:00"
+            "updated_at": "2026-12-31T10:45:06+08:00"
           },
           "60": {
-            "value": 167.50000000000028,
+            "value": 167.47500000000028,
             "previous": 167.16666666666694,
             "direction": "up",
-            "delta": 0.3333333333333428,
-            "bias_pct": 28.656716417910232,
+            "delta": 0.3083333333333371,
+            "bias_pct": 27.78026571129999,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:07+08:00"
+            "updated_at": "2026-12-31T10:45:06+08:00"
           },
           "120": {
-            "value": 171.7450833333333,
+            "value": 171.7325833333333,
             "previous": 171.28749999999997,
             "direction": "up",
-            "delta": 0.4575833333333321,
-            "bias_pct": 25.476663330003156,
+            "delta": 0.4450833333333435,
+            "bias_pct": 24.612345453760256,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:07+08:00"
+            "updated_at": "2026-12-31T10:45:06+08:00"
           },
           "240": {
-            "value": 137.86337499999985,
+            "value": 137.85712499999985,
             "previous": 137.22937499999983,
             "direction": "up",
-            "delta": 0.6340000000000146,
-            "bias_pct": 56.314176988631125,
+            "delta": 0.6277500000000202,
+            "bias_pct": 55.233180729686794,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:07+08:00"
+            "updated_at": "2026-12-31T10:45:06+08:00"
           }
         },
         "month_season_relation": "above",
@@ -1482,29 +1482,29 @@
               "samples": 1212,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:07+08:00",
+              "updated_at": "2026-12-31T10:45:06+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-31",
               "period_end": "2026-12-31",
-              "dif": 11.893142754061785,
-              "signal": 8.556790450407275,
-              "histogram": 3.3363523036545093,
+              "dif": 11.773484634403673,
+              "signal": 8.532858826475653,
+              "histogram": 3.2406258079280192,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": null,
-              "delta": 0.6719390761005268,
+              "delta": 0.5762125803740368,
               "samples": 1213,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:07+08:00",
+              "updated_at": "2026-12-31T10:45:06+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-31",
-          "live_histogram": 3.3363523036545093,
+          "live_histogram": 3.2406258079280192,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": 2.6644132275539825,
@@ -1546,29 +1546,29 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:07+08:00",
+              "updated_at": "2026-12-31T10:45:06+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-28",
               "period_end": "2026-12-31",
-              "dif": 10.873491109617646,
-              "signal": 8.91901964732493,
-              "histogram": 1.954471462292716,
+              "dif": 10.753832989959534,
+              "signal": 8.895088023393308,
+              "histogram": 1.858744966566226,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": "red",
-              "delta": 2.538271937467112,
+              "delta": 2.442545441740622,
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:07+08:00",
+              "updated_at": "2026-12-31T10:45:06+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-28",
-          "live_histogram": 1.954471462292716,
+          "live_histogram": 1.858744966566226,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": -0.5838004751743959,
@@ -1610,29 +1610,29 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:07+08:00",
+              "updated_at": "2026-12-31T10:45:06+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-01",
               "period_end": "2026-12-31",
-              "dif": 33.34234698954742,
-              "signal": 24.441396066897482,
-              "histogram": 8.90095092264994,
+              "dif": 33.22268886988931,
+              "signal": 24.417464442965862,
+              "histogram": 8.805224426923449,
               "direction": "up",
               "color": "red",
               "expansion": "expand",
               "flip": null,
-              "delta": 1.8023902244552943,
+              "delta": 1.7066637287288025,
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:07+08:00",
+              "updated_at": "2026-12-31T10:45:06+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-01",
-          "live_histogram": 8.90095092264994,
+          "live_histogram": 8.805224426923449,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": 7.098560698194646,
@@ -1642,9 +1642,9 @@
           "confirmed_weakening": true
         },
         "daily_kd": {
-          "k": 80.3216016920401,
-          "d": 74.92199048355432,
-          "rsv": 84.61538461538461,
+          "k": 79.36006323050165,
+          "d": 74.6014776630415,
+          "rsv": 81.73076923076923,
           "k_direction": "up",
           "d_direction": "up",
           "crossover": null,
@@ -1674,27 +1674,27 @@
       },
       "guard_positions": {
         "ma5": {
-          "price": 200.3,
-          "distance_from_cost_pct": -2.2926829268292592,
-          "distance_from_current_pct": 7.053364269141527,
-          "estimated_exit_return_pct": -2.2926829268292592,
-          "estimated_giveback_pp": 11.317073170731707,
+          "price": 200.0,
+          "distance_from_cost_pct": -2.4390243902439046,
+          "distance_from_current_pct": 6.5420560747663545,
+          "estimated_exit_return_pct": -2.4390243902439046,
+          "estimated_giveback_pp": 11.463414634146352,
           "below": false,
           "confirmed": false
         },
         "ma10": {
-          "price": 194.3000000000001,
-          "distance_from_cost_pct": -5.219512195121901,
-          "distance_from_current_pct": 9.837587006960511,
-          "estimated_exit_return_pct": -5.219512195121901,
-          "estimated_giveback_pp": 14.243902439024348,
+          "price": 194.1500000000001,
+          "distance_from_cost_pct": -5.292682926829229,
+          "distance_from_current_pct": 9.275700934579396,
+          "estimated_exit_return_pct": -5.292682926829229,
+          "estimated_giveback_pp": 14.317073170731675,
           "below": false,
           "confirmed": false
         },
         "previous_week_close": {
           "price": 188.5,
           "distance_from_cost_pct": -8.048780487804875,
-          "distance_from_current_pct": 12.529002320185615,
+          "distance_from_current_pct": 11.91588785046729,
           "estimated_exit_return_pct": -8.048780487804875,
           "estimated_giveback_pp": 17.07317073170732,
           "below": false,
@@ -1708,7 +1708,7 @@
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 5.1219512195122,
+            "observed": 4.390243902439028,
             "reference": [
               -2.0,
               2.0
@@ -1716,19 +1716,19 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "loss_stop": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 5.1219512195122,
+            "observed": 4.390243902439028,
             "reference": -7.0,
-            "delta": 12.1219512195122,
+            "delta": 11.390243902439028,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "loss_intraday_touch": {
             "met": false,
@@ -1740,19 +1740,19 @@
             "delta": 3.829268292682924,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma5": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 215.5,
-            "reference": 200.3,
-            "delta": 15.199999999999989,
+            "observed": 214.0,
+            "reference": 200.0,
+            "delta": 14.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "office": {
@@ -1761,36 +1761,36 @@
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 215.5,
-            "reference": 200.3,
-            "delta": 15.199999999999989,
+            "observed": 214.0,
+            "reference": 200.0,
+            "delta": 14.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma10": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "action",
-            "observed": 215.5,
-            "reference": 194.3000000000001,
-            "delta": 21.199999999999903,
+            "observed": 214.0,
+            "reference": 194.1500000000001,
+            "delta": 19.84999999999991,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "live_weekly_close_decline": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 215.5,
+            "observed": 214.0,
             "reference": 188.5,
-            "delta": 27.0,
+            "delta": 25.5,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": true,
@@ -1802,7 +1802,7 @@
             "delta": -10.0,
             "advice": "週收盤整體轉弱，可準備出清。",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "profit_15_activated": {
             "met": false,
@@ -1814,19 +1814,19 @@
             "delta": -5.975609756097553,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "weekly_macd_weakening": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 1.954471462292716,
+            "observed": 1.858744966566226,
             "reference": -0.5838004751743959,
-            "delta": 2.538271937467112,
+            "delta": 2.442545441740622,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "weekly_macd_exit": {
             "met": false,
@@ -1838,31 +1838,31 @@
             "delta": 1.374403668224323,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_ma5": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 2.2926829268292592,
+            "observed": 2.4390243902439046,
             "reference": 10.0,
-            "delta": -7.70731707317074,
+            "delta": -7.560975609756095,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_ma10": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 5.219512195121901,
+            "observed": 5.292682926829229,
             "reference": 10.0,
-            "delta": -4.780487804878099,
+            "delta": -4.707317073170771,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_previous_week_close": {
             "met": false,
@@ -1874,7 +1874,7 @@
             "delta": -1.9512195121951255,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         }
       },
@@ -1893,7 +1893,7 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T10:15:07+08:00",
+        "quote_as_of": "2026-12-31T10:45:07+08:00",
         "market_data_date": "2026-12-31",
         "analysis_basis": "current_session",
         "status": "ok"
@@ -1951,14 +1951,14 @@
         "previous_close": 1490.0,
         "reference_price": 1490.0,
         "change_pct": 5.033557046979875,
-        "captured_at": "2026-12-31T10:15:08+08:00",
-        "source_updated_at": 1798683308036087,
+        "captured_at": "2026-12-31T10:45:08+08:00",
+        "source_updated_at": 1798685106095665,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
         "high_time": 1798683072672121,
         "low_time": 1798678996450770,
-        "close_time": 1798683282353556,
+        "close_time": 1798685101697376,
         "limit_down_price": 1345.0,
         "currently_limit_down": false,
         "hit_limit_down": false
@@ -1973,7 +1973,7 @@
             "bias_pct": 2.9605263157896244,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:08+08:00"
+            "updated_at": "2026-12-31T10:45:08+08:00"
           },
           "10": {
             "value": 1553.9999999999993,
@@ -1983,7 +1983,7 @@
             "bias_pct": 0.7078507078507545,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:08+08:00"
+            "updated_at": "2026-12-31T10:45:08+08:00"
           },
           "20": {
             "value": 1541.749999999999,
@@ -1993,7 +1993,7 @@
             "bias_pct": 1.5080265931571857,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:08+08:00"
+            "updated_at": "2026-12-31T10:45:08+08:00"
           },
           "60": {
             "value": 1448.4999999999993,
@@ -2003,7 +2003,7 @@
             "bias_pct": 8.042802899551305,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:08+08:00"
+            "updated_at": "2026-12-31T10:45:08+08:00"
           },
           "120": {
             "value": 1389.1775833333327,
@@ -2013,7 +2013,7 @@
             "bias_pct": 12.656583202615558,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:08+08:00"
+            "updated_at": "2026-12-31T10:45:08+08:00"
           },
           "240": {
             "value": 1425.6155833333344,
@@ -2023,7 +2023,7 @@
             "bias_pct": 9.777138963419652,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:08+08:00"
+            "updated_at": "2026-12-31T10:45:08+08:00"
           }
         },
         "month_season_relation": "above",
@@ -2060,7 +2060,7 @@
               "samples": 1209,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:08+08:00",
+              "updated_at": "2026-12-31T10:45:08+08:00",
               "completed": true
             },
             {
@@ -2077,7 +2077,7 @@
               "samples": 1210,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:08+08:00",
+              "updated_at": "2026-12-31T10:45:08+08:00",
               "completed": false
             }
           ],
@@ -2124,7 +2124,7 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:08+08:00",
+              "updated_at": "2026-12-31T10:45:08+08:00",
               "completed": true
             },
             {
@@ -2141,7 +2141,7 @@
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:08+08:00",
+              "updated_at": "2026-12-31T10:45:08+08:00",
               "completed": false
             }
           ],
@@ -2188,7 +2188,7 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:08+08:00",
+              "updated_at": "2026-12-31T10:45:08+08:00",
               "completed": true
             },
             {
@@ -2205,7 +2205,7 @@
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:08+08:00",
+              "updated_at": "2026-12-31T10:45:08+08:00",
               "completed": false
             }
           ],
@@ -2294,7 +2294,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "loss_stop": {
             "met": false,
@@ -2306,7 +2306,7 @@
             "delta": 9.960526315789469,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "loss_intraday_touch": {
             "met": false,
@@ -2318,7 +2318,7 @@
             "delta": 1.4078947368421018,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma5": {
             "met": false,
@@ -2330,7 +2330,7 @@
             "delta": 45.000000000002274,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "office": {
@@ -2344,7 +2344,7 @@
             "delta": 45.000000000002274,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma10": {
             "met": false,
@@ -2356,7 +2356,7 @@
             "delta": 11.000000000000682,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "live_weekly_close_decline": {
             "met": false,
@@ -2368,7 +2368,7 @@
             "delta": 15.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": true,
@@ -2380,7 +2380,7 @@
             "delta": -90.0,
             "advice": "週收盤整體轉弱，可準備出清。",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "profit_15_activated": {
             "met": false,
@@ -2392,7 +2392,7 @@
             "delta": -10.394736842105265,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "weekly_macd_weakening": {
             "met": false,
@@ -2404,7 +2404,7 @@
             "delta": 1.154747735354455,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "weekly_macd_exit": {
             "met": false,
@@ -2416,7 +2416,7 @@
             "delta": 1.930850948269189,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_ma5": {
             "met": false,
@@ -2428,7 +2428,7 @@
             "delta": -9.999999999999856,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_ma10": {
             "met": false,
@@ -2440,7 +2440,7 @@
             "delta": -10.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "guard_distance_over_previous_week_close": {
             "met": false,
@@ -2452,7 +2452,7 @@
             "delta": -10.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         }
       },
@@ -2471,7 +2471,7 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T10:15:08+08:00",
+        "quote_as_of": "2026-12-31T10:45:08+08:00",
         "market_data_date": "2026-12-31",
         "analysis_basis": "current_session",
         "status": "ok"
@@ -2529,14 +2529,14 @@
         "previous_close": 3920.0,
         "reference_price": 3920.0,
         "change_pct": 1.913265306122458,
-        "captured_at": "2026-12-31T10:15:10+08:00",
-        "source_updated_at": 1798683309714910,
+        "captured_at": "2026-12-31T10:45:09+08:00",
+        "source_updated_at": 1798685107259330,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
         "high_time": 1798680735001541,
         "low_time": 1798678812248962,
-        "close_time": 1798683266832361,
+        "close_time": 1798685096731307,
         "limit_down_price": 3530.0,
         "currently_limit_down": false,
         "hit_limit_down": false
@@ -2551,7 +2551,7 @@
             "bias_pct": 1.370210606445177,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:09+08:00"
+            "updated_at": "2026-12-31T10:45:09+08:00"
           },
           "10": {
             "value": 4232.999999999993,
@@ -2561,7 +2561,7 @@
             "bias_pct": -5.622489959839195,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:09+08:00"
+            "updated_at": "2026-12-31T10:45:09+08:00"
           },
           "20": {
             "value": 4179.250000000004,
@@ -2571,7 +2571,7 @@
             "bias_pct": -4.408685768977771,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:09+08:00"
+            "updated_at": "2026-12-31T10:45:09+08:00"
           },
           "60": {
             "value": 3848.9166666666633,
@@ -2581,7 +2581,7 @@
             "bias_pct": 3.795440275402262,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:09+08:00"
+            "updated_at": "2026-12-31T10:45:09+08:00"
           },
           "120": {
             "value": 3776.7461666666672,
@@ -2591,7 +2591,7 @@
             "bias_pct": 5.778885413577117,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:09+08:00"
+            "updated_at": "2026-12-31T10:45:09+08:00"
           },
           "240": {
             "value": 3764.7792083333375,
@@ -2601,7 +2601,7 @@
             "bias_pct": 6.115120673134533,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:09+08:00"
+            "updated_at": "2026-12-31T10:45:09+08:00"
           }
         },
         "month_season_relation": "above",
@@ -2638,7 +2638,7 @@
               "samples": 1212,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:09+08:00",
+              "updated_at": "2026-12-31T10:45:09+08:00",
               "completed": true
             },
             {
@@ -2655,7 +2655,7 @@
               "samples": 1213,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:09+08:00",
+              "updated_at": "2026-12-31T10:45:09+08:00",
               "completed": false
             }
           ],
@@ -2702,7 +2702,7 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:09+08:00",
+              "updated_at": "2026-12-31T10:45:09+08:00",
               "completed": true
             },
             {
@@ -2719,7 +2719,7 @@
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:09+08:00",
+              "updated_at": "2026-12-31T10:45:09+08:00",
               "completed": false
             }
           ],
@@ -2766,7 +2766,7 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:09+08:00",
+              "updated_at": "2026-12-31T10:45:09+08:00",
               "completed": true
             },
             {
@@ -2783,7 +2783,7 @@
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:09+08:00",
+              "updated_at": "2026-12-31T10:45:09+08:00",
               "completed": false
             }
           ],
@@ -2872,7 +2872,7 @@
             "delta": -1.233766233766227,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma60": {
             "met": false,
@@ -2884,7 +2884,7 @@
             "delta": 146.08333333333667,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "in_low_buy_region": {
             "met": true,
@@ -2899,7 +2899,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "add_decline_threshold_met": {
             "met": false,
@@ -2911,7 +2911,7 @@
             "delta": -10.766233766233773,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "is_green_day": {
             "met": false,
@@ -2923,7 +2923,7 @@
             "delta": 1.913265306122458,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "add_observation": {
             "met": false,
@@ -2935,7 +2935,7 @@
             "delta": -10.766233766233773,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "hit_limit_down": {
             "met": false,
@@ -2947,7 +2947,7 @@
             "delta": 305.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "deep_limit_down_observation": {
             "met": false,
@@ -2959,7 +2959,7 @@
             "delta": -10.766233766233773,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "core_defense": {
@@ -2973,7 +2973,7 @@
             "delta": 9.515891301430827,
             "advice": "",
             "effective_period": "2026-12-01",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_monthly_macd_exit": {
             "met": false,
@@ -2985,7 +2985,7 @@
             "delta": 13.726689375420449,
             "advice": "",
             "effective_period": "2026-11-01",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "market_transition": {
@@ -2999,7 +2999,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "take_profit": {
@@ -3013,7 +3013,7 @@
             "delta": -237.99999999999272,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma20": {
             "met": null,
@@ -3025,7 +3025,7 @@
             "delta": -184.25000000000364,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "live_weekly_close_decline": {
             "met": null,
@@ -3037,7 +3037,7 @@
             "delta": -130.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": null,
@@ -3049,7 +3049,7 @@
             "delta": -460.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         }
       },
@@ -3060,7 +3060,7 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T10:15:10+08:00",
+        "quote_as_of": "2026-12-31T10:45:09+08:00",
         "market_data_date": "2026-12-31",
         "analysis_basis": "current_session",
         "status": "ok"
@@ -3078,7 +3078,7 @@
       },
       "holding": {
         "avg_cost": 651.7777777777778,
-        "return_pct": 4.636890555744966,
+        "return_pct": 5.250596658711215,
         "tplus": 23,
         "calendar_days": 34,
         "buy_count": 3,
@@ -3095,7 +3095,7 @@
         "high_price_upper_bound": 738.0,
         "low_price_lower_bound": 558.0,
         "history_extrema_complete": true,
-        "profit_giveback_pp": 7.253353346694059,
+        "profit_giveback_pp": 6.63964724372781,
         "day_verified_low_return_pct": 4.023184452778716,
         "day_low_return_lower_bound_pct": 4.023184452778716
       },
@@ -3105,41 +3105,41 @@
           "price": 656.0,
           "amount": 32800.0,
           "change_from_previous_buy_pct": null,
-          "change_to_current_pct": 3.963414634146334
+          "change_to_current_pct": 4.57317073170731
         },
         {
           "trade_datetime": "2026-12-03T12:32:00+08:00",
           "price": 695.0,
           "amount": 13900.0,
           "change_from_previous_buy_pct": 5.945121951219523,
-          "change_to_current_pct": -1.8705035971222972
+          "change_to_current_pct": -1.2949640287769792
         },
         {
           "trade_datetime": "2026-12-11T10:54:58+08:00",
           "price": 598.0,
           "amount": 11960.0,
           "change_from_previous_buy_pct": -13.956834532374096,
-          "change_to_current_pct": 14.046822742474907
+          "change_to_current_pct": 14.71571906354514
         }
       ],
       "quote": {
         "symbol": "6781",
         "trade_date": "2026-12-31",
-        "price": 682.0,
+        "price": 686.0,
         "open": 682.0,
-        "high": 685.0,
+        "high": 686.0,
         "low": 678.0,
         "previous_close": 689.0,
         "reference_price": 689.0,
-        "change_pct": -1.0159651669085612,
-        "captured_at": "2026-12-31T10:15:11+08:00",
-        "source_updated_at": 1798683303025478,
+        "change_pct": -0.43541364296081353,
+        "captured_at": "2026-12-31T10:45:10+08:00",
+        "source_updated_at": 1798685093789576,
         "phase": "intraday",
         "confirmed": false,
         "quality": "ok",
-        "high_time": 1798679836386345,
+        "high_time": 1798684859119197,
         "low_time": 1798682553328444,
-        "close_time": 1798683036289978,
+        "close_time": 1798685086098151,
         "limit_down_price": 621.0,
         "currently_limit_down": false,
         "hit_limit_down": false
@@ -3147,64 +3147,64 @@
       "technical": {
         "moving_averages": {
           "5": {
-            "value": 674.8000000000014,
+            "value": 675.6000000000015,
             "previous": 669.2000000000014,
             "direction": "up",
-            "delta": 5.600000000000023,
-            "bias_pct": 1.0669828097211953,
+            "delta": 6.400000000000091,
+            "bias_pct": 1.5393724097096717,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:11+08:00"
+            "updated_at": "2026-12-31T10:45:10+08:00"
           },
           "10": {
-            "value": 671.0000000000015,
+            "value": 671.4000000000015,
             "previous": 665.9000000000015,
             "direction": "up",
-            "delta": 5.100000000000023,
-            "bias_pct": 1.6393442622948617,
+            "delta": 5.5,
+            "bias_pct": 2.1745606196006184,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:11+08:00"
+            "updated_at": "2026-12-31T10:45:10+08:00"
           },
           "20": {
-            "value": 659.3000000000004,
+            "value": 659.5000000000003,
             "previous": 659.3000000000004,
-            "direction": "flat",
-            "delta": 0.0,
-            "bias_pct": 3.4430456544819688,
+            "direction": "up",
+            "delta": 0.1999999999999318,
+            "bias_pct": 4.018195602729291,
             "price_relation": "above",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:11+08:00"
+            "updated_at": "2026-12-31T10:45:10+08:00"
           },
           "60": {
-            "value": 765.0666666666672,
+            "value": 765.1333333333338,
             "previous": 770.7833333333339,
             "direction": "down",
-            "delta": -5.716666666666697,
-            "bias_pct": -10.85744161728831,
+            "delta": -5.650000000000091,
+            "bias_pct": -10.342423978391613,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:11+08:00"
+            "updated_at": "2026-12-31T10:45:10+08:00"
           },
           "120": {
-            "value": 904.682500000001,
+            "value": 904.7158333333343,
             "previous": 908.6303333333344,
             "direction": "down",
-            "delta": -3.947833333333392,
-            "bias_pct": -24.614436556471553,
+            "delta": -3.914500000000089,
+            "bias_pct": -24.175086283999015,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:11+08:00"
+            "updated_at": "2026-12-31T10:45:10+08:00"
           },
           "240": {
-            "value": 1010.4715416666638,
+            "value": 1010.4882083333305,
             "previous": 1012.9577499999972,
             "direction": "down",
-            "delta": -2.4862083333333658,
-            "bias_pct": -32.50675829275562,
+            "delta": -2.4695416666667143,
+            "bias_pct": -32.11202324354995,
             "price_relation": "below",
             "confirmed": false,
-            "updated_at": "2026-12-31T10:15:11+08:00"
+            "updated_at": "2026-12-31T10:45:10+08:00"
           }
         },
         "month_season_relation": "below",
@@ -3241,29 +3241,29 @@
               "samples": 1212,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:11+08:00",
+              "updated_at": "2026-12-31T10:45:10+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-31",
               "period_end": "2026-12-31",
-              "dif": -10.394379447876986,
-              "signal": -21.141300883278245,
-              "histogram": 10.746921435401259,
+              "dif": -10.075291128788649,
+              "signal": -21.07748321946058,
+              "histogram": 11.00219209067193,
               "direction": "down",
               "color": "red",
               "expansion": "shrink",
               "flip": null,
-              "delta": -0.45171061406275115,
+              "delta": -0.1964399587920802,
               "samples": 1213,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:11+08:00",
+              "updated_at": "2026-12-31T10:45:10+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-31",
-          "live_histogram": 10.746921435401259,
+          "live_histogram": 11.00219209067193,
           "live_direction": "down",
           "live_weakening": true,
           "previous_histogram": 11.19863204946401,
@@ -3305,29 +3305,29 @@
               "samples": 257,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:11+08:00",
+              "updated_at": "2026-12-31T10:45:10+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-28",
               "period_end": "2026-12-31",
-              "dif": -115.09147884729043,
-              "signal": -100.02811406042261,
-              "histogram": -15.063364786867822,
+              "dif": -114.7723905282021,
+              "signal": -99.96429639660494,
+              "histogram": -14.808094131597159,
               "direction": "up",
               "color": "green",
               "expansion": "shrink",
               "flip": null,
-              "delta": 7.499345862653797,
+              "delta": 7.754616517924461,
               "samples": 258,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:11+08:00",
+              "updated_at": "2026-12-31T10:45:10+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-28",
-          "live_histogram": -15.063364786867822,
+          "live_histogram": -14.808094131597159,
           "live_direction": "up",
           "live_weakening": false,
           "previous_histogram": -22.56271064952162,
@@ -3369,29 +3369,29 @@
               "samples": 60,
               "sufficient": true,
               "source_confirmed": true,
-              "updated_at": "2026-12-31T10:15:11+08:00",
+              "updated_at": "2026-12-31T10:45:10+08:00",
               "completed": true
             },
             {
               "period_key": "2026-12-01",
               "period_end": "2026-12-31",
-              "dif": -25.681469425486284,
-              "signal": 35.78770731762946,
-              "histogram": -61.469176743115746,
+              "dif": -25.362381106397947,
+              "signal": 35.85152498144713,
+              "histogram": -61.213906087845075,
               "direction": "down",
               "color": "green",
               "expansion": "expand",
               "flip": null,
-              "delta": -9.455743596245533,
+              "delta": -9.200472940974862,
               "samples": 61,
               "sufficient": true,
               "source_confirmed": false,
-              "updated_at": "2026-12-31T10:15:11+08:00",
+              "updated_at": "2026-12-31T10:45:10+08:00",
               "completed": false
             }
           ],
           "live_period": "2026-12-01",
-          "live_histogram": -61.469176743115746,
+          "live_histogram": -61.213906087845075,
           "live_direction": "down",
           "live_weakening": true,
           "previous_histogram": -52.01343314687021,
@@ -3401,9 +3401,9 @@
           "confirmed_weakening": true
         },
         "daily_kd": {
-          "k": 77.96684152658156,
-          "d": 75.21970912136953,
-          "rsv": 72.88135593220339,
+          "k": 80.22672853223128,
+          "d": 75.97300478991944,
+          "rsv": 79.66101694915254,
           "k_direction": "down",
           "d_direction": "up",
           "crossover": null,
@@ -3429,34 +3429,34 @@
         "planned_buys_max": 10,
         "actual_buys": 3,
         "last_buy_price": 598.0,
-        "decline_from_last_buy_pct": -14.046822742474907,
+        "decline_from_last_buy_pct": -14.71571906354514,
         "add_threshold_pct": 7.0,
         "add_reference_price": 556.14,
         "paused": true
       },
       "guard_positions": {
         "ma10": {
-          "price": 671.0000000000015,
-          "distance_from_cost_pct": 2.949198772588013,
-          "distance_from_current_pct": 1.612903225806235,
-          "estimated_exit_return_pct": 2.949198772588013,
-          "estimated_giveback_pp": 8.941045129851013,
+          "price": 671.4000000000015,
+          "distance_from_cost_pct": 3.0105693828846425,
+          "distance_from_current_pct": 2.1282798833817123,
+          "estimated_exit_return_pct": 3.0105693828846425,
+          "estimated_giveback_pp": 8.879674519554381,
           "below": false,
           "confirmed": false
         },
         "ma20": {
-          "price": 659.3000000000004,
-          "distance_from_cost_pct": 1.1541084214115704,
-          "distance_from_current_pct": 3.3284457478005263,
-          "estimated_exit_return_pct": 1.1541084214115704,
-          "estimated_giveback_pp": 10.736135481027453,
+          "price": 659.5000000000003,
+          "distance_from_cost_pct": 1.1847937265598851,
+          "distance_from_current_pct": 3.8629737609328947,
+          "estimated_exit_return_pct": 1.1847937265598851,
+          "estimated_giveback_pp": 10.70545017587914,
           "below": false,
           "confirmed": false
         },
         "previous_week_close": {
           "price": 659.0,
           "distance_from_cost_pct": 1.108080463689043,
-          "distance_from_current_pct": 3.3724340175953076,
+          "distance_from_current_pct": 3.9358600583090384,
           "estimated_exit_return_pct": 1.108080463689043,
           "estimated_giveback_pp": 10.782163438749983,
           "below": false,
@@ -3466,79 +3466,79 @@
       "conditions": {
         "add": {
           "currently_profit_over_pause": {
-            "met": false,
+            "met": true,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": 4.636890555744966,
+            "observed": 5.250596658711215,
             "reference": 5.0,
-            "delta": -0.3631094442550342,
-            "advice": "",
+            "delta": 0.25059665871121517,
+            "advice": "暫估：目前獲利超過門檻，暫停加碼。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma60": {
             "met": true,
             "confirmed": false,
             "applicable": true,
             "severity": "info",
-            "observed": 682.0,
-            "reference": 765.0666666666672,
-            "delta": -83.06666666666717,
+            "observed": 686.0,
+            "reference": 765.1333333333338,
+            "delta": -79.13333333333378,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "in_low_buy_region": {
             "met": true,
             "confirmed": false,
             "applicable": true,
             "severity": "info",
-            "observed": 682.0,
+            "observed": 686.0,
             "reference": {
-              "ma20": 659.3000000000004,
-              "ma60": 765.0666666666672
+              "ma20": 659.5000000000003,
+              "ma60": 765.1333333333338
             },
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "add_decline_threshold_met": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "info",
-            "observed": -14.046822742474907,
+            "observed": -14.71571906354514,
             "reference": 7.0,
-            "delta": -21.04682274247491,
+            "delta": -21.71571906354514,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "is_green_day": {
             "met": true,
             "confirmed": false,
             "applicable": true,
             "severity": "info",
-            "observed": -1.0159651669085612,
+            "observed": -0.43541364296081353,
             "reference": 0,
-            "delta": -1.0159651669085612,
+            "delta": -0.43541364296081353,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "add_observation": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": -14.046822742474907,
+            "observed": -14.71571906354514,
             "reference": 7.0,
-            "delta": -21.04682274247491,
+            "delta": -21.71571906354514,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "hit_limit_down": {
             "met": false,
@@ -3550,19 +3550,19 @@
             "delta": 57.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "deep_limit_down_observation": {
             "met": false,
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": -14.046822742474907,
+            "observed": -14.71571906354514,
             "reference": 7.0,
-            "delta": -21.04682274247491,
+            "delta": -21.71571906354514,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "core_defense": {
@@ -3571,12 +3571,12 @@
             "confirmed": false,
             "applicable": true,
             "severity": "warning",
-            "observed": -61.469176743115746,
+            "observed": -61.213906087845075,
             "reference": -52.01343314687021,
-            "delta": -9.455743596245533,
+            "delta": -9.200472940974862,
             "advice": "暫估：月中 MACD 轉弱，暫停加碼。",
             "effective_period": "2026-12-01",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_monthly_macd_exit": {
             "met": true,
@@ -3588,7 +3588,7 @@
             "delta": -17.77598712442594,
             "advice": "月 MACD 已確認轉弱，建議出清。",
             "effective_period": "2026-11-01",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "market_transition": {
@@ -3602,7 +3602,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         },
         "take_profit": {
@@ -3611,36 +3611,36 @@
             "confirmed": null,
             "applicable": false,
             "severity": "action",
-            "observed": 682.0,
-            "reference": 671.0000000000015,
-            "delta": 10.999999999998522,
+            "observed": 686.0,
+            "reference": 671.4000000000015,
+            "delta": 14.599999999998545,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "below_ma20": {
             "met": null,
             "confirmed": null,
             "applicable": false,
             "severity": "action",
-            "observed": 682.0,
-            "reference": 659.3000000000004,
-            "delta": 22.69999999999959,
+            "observed": 686.0,
+            "reference": 659.5000000000003,
+            "delta": 26.49999999999966,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "live_weekly_close_decline": {
             "met": null,
             "confirmed": null,
             "applicable": false,
             "severity": "warning",
-            "observed": 682.0,
+            "observed": 686.0,
             "reference": 659.0,
-            "delta": 23.0,
+            "delta": 27.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": null,
@@ -3652,7 +3652,7 @@
             "delta": 0.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T10:15:15+08:00"
+            "evaluated_at": "2026-12-31T10:45:15+08:00"
           }
         }
       },
@@ -3670,6 +3670,13 @@
           "severity": "warning",
           "confirmed": false,
           "text": "暫估：月中 MACD 轉弱，暫停加碼。"
+        },
+        {
+          "group": "add",
+          "condition": "currently_profit_over_pause",
+          "severity": "warning",
+          "confirmed": false,
+          "text": "暫估：目前獲利超過門檻，暫停加碼。"
         }
       ],
       "data_quality": {
@@ -3678,7 +3685,7 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T10:15:11+08:00",
+        "quote_as_of": "2026-12-31T10:45:10+08:00",
         "market_data_date": "2026-12-31",
         "analysis_basis": "current_session",
         "status": "ok"
@@ -3690,6 +3697,6 @@
     "positions": 5,
     "errors": 0,
     "warnings": 0,
-    "advice_count": 4
+    "advice_count": 5
   }
 }
