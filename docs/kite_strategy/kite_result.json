@@ -3,9 +3,9 @@
     "schema_version": "2.0",
     "strategy_version": "2.0",
     "engine_version": "2.0.5",
-    "generated_at": "2026-12-31T19:00:05+08:00",
+    "generated_at": "2027-01-01T00:00:05+08:00",
     "config_version": "eb03a6c4bc2a6c9770febeb1a5e9bf28231c11af1186b34046289743dd0b9750",
-    "config_updated_at": "2026-12-31T19:00:05+08:00",
+    "config_updated_at": "2027-01-01T00:00:05+08:00",
     "config_timestamp_kind": "observed_at",
     "config_values": {
       "market": {
@@ -36,19 +36,19 @@
         "take_profit_pct": 20.0
       }
     },
-    "input_generated_at": "2026-12-31T19:00:05+08:00",
+    "input_generated_at": "2027-01-01T00:00:05+08:00",
     "run_status": "ok",
     "input_mode": "sheet_csv",
     "is_test": false,
     "quote_as_of": "2026-12-31T18:30:07+08:00",
     "market_data_date": "2026-12-31",
-    "analysis_basis": "current_session",
-    "quote_as_of_kind": "quote_captured_at"
+    "analysis_basis": "last_completed_session",
+    "quote_as_of_kind": "daily_bar_ingested_at"
   },
   "market": {
     "primary_index": "TWOII",
     "data_date": "2026-12-31",
-    "analysis_basis": "current_session",
+    "analysis_basis": "last_completed_session",
     "TWOII": {
       "quote": {
         "symbol": "IX0043",
@@ -58,11 +58,11 @@
         "high": 304.45,
         "low": 297.03,
         "previous_close": 299.96,
-        "reference_price": null,
+        "reference_price": 299.96000000000004,
         "change_pct": 0.7534337911721423,
         "captured_at": "2026-12-31T18:30:07+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798685750000000,
@@ -70,7 +70,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": null,
         "currently_limit_down": null,
-        "hit_limit_down": null
+        "hit_limit_down": null,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -367,11 +369,11 @@
         "high": 39039.16,
         "low": 38490.02,
         "previous_close": 39075.91,
-        "reference_price": null,
+        "reference_price": 39075.909999999996,
         "change_pct": -0.615826989057966,
         "captured_at": "2026-12-31T18:30:06+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798690130000000,
@@ -379,7 +381,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": null,
         "currently_limit_down": null,
-        "hit_limit_down": null
+        "hit_limit_down": null,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -803,9 +807,9 @@
         "previous_close": 917.0,
         "reference_price": 917.0,
         "change_pct": 4.580152671755733,
-        "captured_at": "2026-12-31T18:30:13+08:00",
+        "captured_at": "2026-12-31T18:30:11+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798683033962286,
@@ -813,7 +817,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": 826.0,
         "currently_limit_down": false,
-        "hit_limit_down": false
+        "hit_limit_down": false,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -1146,7 +1152,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "loss_stop": {
             "met": false,
@@ -1158,7 +1164,7 @@
             "delta": 12.500550055005494,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "loss_intraday_touch": {
             "met": false,
@@ -1170,7 +1176,7 @@
             "delta": 6.44994499449945,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma5": {
             "met": false,
@@ -1182,7 +1188,7 @@
             "delta": 57.799999999999045,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "office": {
@@ -1196,7 +1202,7 @@
             "delta": 57.799999999999045,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma10": {
             "met": false,
@@ -1208,7 +1214,7 @@
             "delta": 122.19999999999777,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "live_weekly_close_decline": {
             "met": false,
@@ -1220,7 +1226,7 @@
             "delta": 129.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": false,
@@ -1232,7 +1238,7 @@
             "delta": 127.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "profit_15_activated": {
             "met": false,
@@ -1244,7 +1250,7 @@
             "delta": -9.499449944994506,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "weekly_macd_weakening": {
             "met": false,
@@ -1256,7 +1262,7 @@
             "delta": 14.188209734904227,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "weekly_macd_exit": {
             "met": false,
@@ -1268,7 +1274,7 @@
             "delta": 9.480903670586297,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_ma5": {
             "met": false,
@@ -1280,7 +1286,7 @@
             "delta": -9.141914191419245,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_ma10": {
             "met": false,
@@ -1292,7 +1298,7 @@
             "delta": -2.0572057205722993,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_previous_week_close": {
             "met": false,
@@ -1304,7 +1310,7 @@
             "delta": -1.3091309130913071,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         }
       },
@@ -1315,9 +1321,9 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T18:30:13+08:00",
+        "quote_as_of": "2026-12-31T18:30:11+08:00",
         "market_data_date": "2026-12-31",
-        "analysis_basis": "current_session",
+        "analysis_basis": "last_completed_session",
         "status": "ok"
       }
     },
@@ -1373,9 +1379,9 @@
         "previous_close": 203.5,
         "reference_price": 203.5,
         "change_pct": 1.9656019656019597,
-        "captured_at": "2026-12-31T18:30:17+08:00",
+        "captured_at": "2026-12-31T18:30:16+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798680564403370,
@@ -1383,7 +1389,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": 183.5,
         "currently_limit_down": false,
-        "hit_limit_down": false
+        "hit_limit_down": false,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -1716,7 +1724,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "loss_stop": {
             "met": false,
@@ -1728,7 +1736,7 @@
             "delta": 8.219512195121952,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "loss_intraday_touch": {
             "met": false,
@@ -1740,7 +1748,7 @@
             "delta": 3.829268292682924,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma5": {
             "met": false,
@@ -1752,7 +1760,7 @@
             "delta": 8.800000000000011,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "office": {
@@ -1766,7 +1774,7 @@
             "delta": 8.800000000000011,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma10": {
             "met": false,
@@ -1778,7 +1786,7 @@
             "delta": 13.999999999999915,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "live_weekly_close_decline": {
             "met": false,
@@ -1790,7 +1798,7 @@
             "delta": 19.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": true,
@@ -1802,7 +1810,7 @@
             "delta": -10.0,
             "advice": "週收盤整體轉弱，可準備出清。",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "profit_15_activated": {
             "met": false,
@@ -1814,7 +1822,7 @@
             "delta": -5.975609756097553,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "weekly_macd_weakening": {
             "met": false,
@@ -1826,7 +1834,7 @@
             "delta": 2.027730626925795,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "weekly_macd_exit": {
             "met": false,
@@ -1838,7 +1846,7 @@
             "delta": 1.374403668224323,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_ma5": {
             "met": false,
@@ -1850,7 +1858,7 @@
             "delta": -6.92682926829268,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_ma10": {
             "met": false,
@@ -1862,7 +1870,7 @@
             "delta": -4.390243902439064,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_previous_week_close": {
             "met": false,
@@ -1874,7 +1882,7 @@
             "delta": -1.9512195121951255,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         }
       },
@@ -1893,9 +1901,9 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T18:30:17+08:00",
+        "quote_as_of": "2026-12-31T18:30:16+08:00",
         "market_data_date": "2026-12-31",
-        "analysis_basis": "current_session",
+        "analysis_basis": "last_completed_session",
         "status": "ok"
       }
     },
@@ -1951,9 +1959,9 @@
         "previous_close": 1490.0,
         "reference_price": 1490.0,
         "change_pct": 2.684563758389258,
-        "captured_at": "2026-12-31T18:30:22+08:00",
+        "captured_at": "2026-12-31T18:30:21+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798690285825015,
@@ -1961,7 +1969,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": 1345.0,
         "currently_limit_down": false,
-        "hit_limit_down": false
+        "hit_limit_down": false,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -2294,7 +2304,7 @@
             "delta": null,
             "advice": "目前 T+2，損益介於 ±2%，短線動能不足，建議出清並選擇其他標的。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "loss_stop": {
             "met": false,
@@ -2306,7 +2316,7 @@
             "delta": 7.657894736842102,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "loss_intraday_touch": {
             "met": false,
@@ -2318,7 +2328,7 @@
             "delta": 1.4078947368421018,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma5": {
             "met": false,
@@ -2330,7 +2340,7 @@
             "delta": 17.000000000002274,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "office": {
@@ -2344,7 +2354,7 @@
             "delta": 17.000000000002274,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma10": {
             "met": true,
@@ -2356,7 +2366,7 @@
             "delta": -20.499999999999318,
             "advice": "若採 10 日線防守，已達出場參考。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "live_weekly_close_decline": {
             "met": true,
@@ -2368,7 +2378,7 @@
             "delta": -20.0,
             "advice": "暫估：現價低於上週收盤，留意週收盤轉弱。",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": true,
@@ -2380,7 +2390,7 @@
             "delta": -90.0,
             "advice": "週收盤整體轉弱，可準備出清。",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "profit_15_activated": {
             "met": false,
@@ -2392,7 +2402,7 @@
             "delta": -9.736842105263165,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "weekly_macd_weakening": {
             "met": false,
@@ -2404,7 +2414,7 @@
             "delta": -1.078870498263651,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "weekly_macd_exit": {
             "met": false,
@@ -2416,7 +2426,7 @@
             "delta": 1.930850948269189,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_ma5": {
             "met": false,
@@ -2428,7 +2438,7 @@
             "delta": -9.539473684210378,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_ma10": {
             "met": false,
@@ -2440,7 +2450,7 @@
             "delta": -10.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "guard_distance_over_previous_week_close": {
             "met": false,
@@ -2452,7 +2462,7 @@
             "delta": -10.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         }
       },
@@ -2492,9 +2502,9 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T18:30:22+08:00",
+        "quote_as_of": "2026-12-31T18:30:21+08:00",
         "market_data_date": "2026-12-31",
-        "analysis_basis": "current_session",
+        "analysis_basis": "last_completed_session",
         "status": "ok"
       }
     },
@@ -2550,9 +2560,9 @@
         "previous_close": 3920.0,
         "reference_price": 3920.0,
         "change_pct": 1.1479591836734748,
-        "captured_at": "2026-12-31T18:30:28+08:00",
+        "captured_at": "2026-12-31T18:30:26+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798685443449473,
@@ -2560,7 +2570,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": 3530.0,
         "currently_limit_down": false,
-        "hit_limit_down": false
+        "hit_limit_down": false,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -2893,7 +2905,7 @@
             "delta": -2.0129870129870175,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma60": {
             "met": false,
@@ -2905,7 +2917,7 @@
             "delta": 116.58333333333667,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "in_low_buy_region": {
             "met": true,
@@ -2920,7 +2932,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "add_decline_threshold_met": {
             "met": false,
@@ -2932,7 +2944,7 @@
             "delta": -9.987012987012982,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "is_green_day": {
             "met": false,
@@ -2944,7 +2956,7 @@
             "delta": 1.1479591836734748,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "add_observation": {
             "met": false,
@@ -2956,7 +2968,7 @@
             "delta": -9.987012987012982,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "hit_limit_down": {
             "met": false,
@@ -2968,7 +2980,7 @@
             "delta": 305.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "deep_limit_down_observation": {
             "met": false,
@@ -2980,7 +2992,7 @@
             "delta": -9.987012987012982,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "core_defense": {
@@ -2994,7 +3006,7 @@
             "delta": 7.601361386900749,
             "advice": "",
             "effective_period": "2026-12-01",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_monthly_macd_exit": {
             "met": false,
@@ -3006,7 +3018,7 @@
             "delta": 13.726689375420449,
             "advice": "",
             "effective_period": "2026-11-01",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "market_transition": {
@@ -3020,7 +3032,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "take_profit": {
@@ -3034,7 +3046,7 @@
             "delta": -264.9999999999927,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma20": {
             "met": null,
@@ -3046,7 +3058,7 @@
             "delta": -212.75000000000364,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "live_weekly_close_decline": {
             "met": null,
@@ -3058,7 +3070,7 @@
             "delta": -160.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": null,
@@ -3070,7 +3082,7 @@
             "delta": -460.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         }
       },
@@ -3081,9 +3093,9 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T18:30:28+08:00",
+        "quote_as_of": "2026-12-31T18:30:26+08:00",
         "market_data_date": "2026-12-31",
-        "analysis_basis": "current_session",
+        "analysis_basis": "last_completed_session",
         "status": "ok"
       }
     },
@@ -3153,9 +3165,9 @@
         "previous_close": 689.0,
         "reference_price": 689.0,
         "change_pct": 0.8708272859216271,
-        "captured_at": "2026-12-31T18:30:32+08:00",
+        "captured_at": "2026-12-31T18:30:31+08:00",
         "source_updated_at": null,
-        "phase": "final",
+        "phase": "historical_close",
         "confirmed": true,
         "quality": "ok",
         "high_time": 1798694468916275,
@@ -3163,7 +3175,9 @@
         "close_time": 1798695000000000,
         "limit_down_price": 621.0,
         "currently_limit_down": false,
-        "hit_limit_down": false
+        "hit_limit_down": false,
+        "source": "daily_prices",
+        "captured_at_kind": "daily_bar_ingested_at"
       },
       "technical": {
         "moving_averages": {
@@ -3496,7 +3510,7 @@
             "delta": 1.6314353903852652,
             "advice": "目前獲利超過門檻，暫停加碼。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma60": {
             "met": true,
@@ -3508,7 +3522,7 @@
             "delta": -70.28333333333387,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "in_low_buy_region": {
             "met": true,
@@ -3523,7 +3537,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "add_decline_threshold_met": {
             "met": false,
@@ -3535,7 +3549,7 @@
             "delta": -23.220735785953178,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "is_green_day": {
             "met": false,
@@ -3547,7 +3561,7 @@
             "delta": 0.8708272859216271,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "add_observation": {
             "met": false,
@@ -3559,7 +3573,7 @@
             "delta": -23.220735785953178,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "hit_limit_down": {
             "met": false,
@@ -3571,7 +3585,7 @@
             "delta": 57.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "deep_limit_down_observation": {
             "met": false,
@@ -3583,7 +3597,7 @@
             "delta": -23.220735785953178,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "core_defense": {
@@ -3597,7 +3611,7 @@
             "delta": -8.626113966615975,
             "advice": "暫估：月中 MACD 轉弱，暫停加碼。",
             "effective_period": "2026-12-01",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_monthly_macd_exit": {
             "met": true,
@@ -3609,7 +3623,7 @@
             "delta": -17.77598712442594,
             "advice": "月 MACD 已確認轉弱，建議出清。",
             "effective_period": "2026-11-01",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "market_transition": {
@@ -3623,7 +3637,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         },
         "take_profit": {
@@ -3637,7 +3651,7 @@
             "delta": 22.699999999998568,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "below_ma20": {
             "met": null,
@@ -3649,7 +3663,7 @@
             "delta": 35.04999999999961,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "live_weekly_close_decline": {
             "met": null,
@@ -3661,7 +3675,7 @@
             "delta": 36.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           },
           "confirmed_weekly_close_decline": {
             "met": null,
@@ -3673,7 +3687,7 @@
             "delta": 0.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2026-12-31T19:00:05+08:00"
+            "evaluated_at": "2027-01-01T00:00:05+08:00"
           }
         }
       },
@@ -3706,9 +3720,9 @@
         "intraday_extreme_time_unavailable_days": [],
         "historical_extrema_note": "交易日以當日最後成本及收盤價計算，無操作日保留高低價。",
         "unknown_conditions": [],
-        "quote_as_of": "2026-12-31T18:30:32+08:00",
+        "quote_as_of": "2026-12-31T18:30:31+08:00",
         "market_data_date": "2026-12-31",
-        "analysis_basis": "current_session",
+        "analysis_basis": "last_completed_session",
         "status": "ok"
       }
     }
