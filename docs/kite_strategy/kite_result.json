@@ -3,11 +3,11 @@
     "schema_version": "2.0",
     "strategy_version": "2.0",
     "condition_status_version": "1.0",
-    "rule_revision": "2026-12-31",
-    "engine_version": "2.0.6",
-    "generated_at": "2027-01-02T14:48:04+08:00",
+    "rule_revision": "2027-01-02",
+    "engine_version": "2.1.0",
+    "generated_at": "2027-01-02T20:11:02+08:00",
     "config_version": "eb03a6c4bc2a6c9770febeb1a5e9bf28231c11af1186b34046289743dd0b9750",
-    "config_updated_at": "2027-01-02T14:48:04+08:00",
+    "config_updated_at": "2027-01-02T20:11:02+08:00",
     "config_timestamp_kind": "observed_at",
     "config_values": {
       "market": {
@@ -38,7 +38,7 @@
         "take_profit_pct": 20.0
       }
     },
-    "input_generated_at": "2027-01-02T14:48:04+08:00",
+    "input_generated_at": "2027-01-02T20:11:02+08:00",
     "run_status": "ok",
     "input_mode": "sheet_csv",
     "is_test": false,
@@ -932,7 +932,12 @@
         "history_extrema_complete": true,
         "profit_giveback_pp": 0,
         "day_verified_low_return_pct": -0.5500550055005493,
-        "day_low_return_lower_bound_pct": -0.5500550055005493
+        "day_low_return_lower_bound_pct": -0.5500550055005493,
+        "entry_bar": {
+          "date": "2026-12-30",
+          "low": 905.0,
+          "source": "completed_daily_bar"
+        }
       },
       "buy_history": [
         {
@@ -1298,7 +1303,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "尚未達 T+2。",
@@ -1314,7 +1319,7 @@
             "delta": 12.500550055005494,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1330,7 +1335,7 @@
             "delta": 6.44994499449945,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1346,7 +1351,7 @@
             "delta": 57.799999999999045,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1364,7 +1369,7 @@
             "delta": 57.799999999999045,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1380,7 +1385,7 @@
             "delta": 122.19999999999777,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1396,7 +1401,7 @@
             "delta": 129.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1412,7 +1417,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "not_applicable",
             "status_reason": "建倉當週不採計建倉前兩週的趨勢。",
@@ -1428,7 +1433,7 @@
             "delta": -9.499449944994506,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "info",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -1444,7 +1449,7 @@
             "delta": 14.188209734904227,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達週 MACD 門檻 15%。",
@@ -1460,7 +1465,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "not_applicable",
             "status_reason": "建倉當週不採計建倉前兩週的趨勢。",
@@ -1476,7 +1481,7 @@
             "delta": -9.141914191419245,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1492,7 +1497,7 @@
             "delta": -2.0572057205722993,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1508,7 +1513,7 @@
             "delta": -1.3091309130913071,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1517,6 +1522,90 @@
         }
       },
       "strategy_advice": [],
+      "price_map": {
+        "version": "1.0",
+        "basis": "cost",
+        "nodes": [
+          {
+            "key": "price",
+            "label": "現價",
+            "price": 959.0,
+            "relative_pct": 5.500550055005493,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "cost",
+            "label": "成本",
+            "price": 909.0,
+            "relative_pct": 0.0,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "entry_low",
+            "label": "進場低",
+            "price": 905.0,
+            "relative_pct": -0.44004400440044167,
+            "icon": "axe",
+            "direction": null,
+            "date": "2026-12-30"
+          },
+          {
+            "key": "ma5",
+            "label": "五日線",
+            "price": 901.200000000001,
+            "relative_pct": -0.8580858085807552,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "loss",
+            "label": "停損",
+            "price": 845.3699999999999,
+            "relative_pct": -7.000000000000018,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "ma10",
+            "label": "十日線",
+            "price": 836.8000000000022,
+            "relative_pct": -7.942794279427701,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "last_week",
+            "label": "週收",
+            "price": 830.0,
+            "relative_pct": -8.690869086908693,
+            "icon": "",
+            "direction": null,
+            "date": "2026-12-21"
+          },
+          {
+            "key": "ma20",
+            "label": "月線",
+            "price": 759.6000000000001,
+            "relative_pct": -16.43564356435642,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          }
+        ],
+        "missing": [],
+        "source": "S1"
+      },
+      "technical_commentary": {
+        "moving_average": "均線多頭排列，五日線、十日線、月線上彎，五日線與十日線間距較前日收斂，成本在均線上方，現價高於各均線，現價若回落5.63%至進場低，相對成本估計損益-0.44%。",
+        "macd": "日線多方動能增強；週線暫估翻紅；月線暫估多方動能增強。已完成期：月向下。"
+      },
       "alert_level": "none",
       "data_quality": {
         "trade_close_pending": false,
@@ -1561,7 +1650,12 @@
         "history_extrema_complete": true,
         "profit_giveback_pp": 7.804878048780495,
         "day_verified_low_return_pct": -3.170731707317076,
-        "day_low_return_lower_bound_pct": -3.170731707317076
+        "day_low_return_lower_bound_pct": -3.170731707317076,
+        "entry_bar": {
+          "date": "2026-12-30",
+          "low": 196.0,
+          "source": "completed_daily_bar"
+        }
       },
       "buy_history": [
         {
@@ -1927,7 +2021,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "尚未達 T+2。",
@@ -1943,7 +2037,7 @@
             "delta": 8.219512195121952,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1959,7 +2053,7 @@
             "delta": 3.829268292682924,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1975,7 +2069,7 @@
             "delta": 8.800000000000011,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -1993,7 +2087,7 @@
             "delta": 8.800000000000011,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2009,7 +2103,7 @@
             "delta": 13.999999999999915,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2025,7 +2119,7 @@
             "delta": 19.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2041,7 +2135,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "not_applicable",
             "status_reason": "建倉當週不採計建倉前兩週的趨勢。",
@@ -2057,7 +2151,7 @@
             "delta": -5.975609756097553,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "info",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -2073,7 +2167,7 @@
             "delta": 2.027730626925795,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達週 MACD 門檻 15%。",
@@ -2089,7 +2183,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "not_applicable",
             "status_reason": "建倉當週不採計建倉前兩週的趨勢。",
@@ -2105,7 +2199,7 @@
             "delta": -6.92682926829268,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2121,7 +2215,7 @@
             "delta": -4.390243902439064,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2137,7 +2231,7 @@
             "delta": -1.9512195121951255,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2146,6 +2240,90 @@
         }
       },
       "strategy_advice": [],
+      "price_map": {
+        "version": "1.0",
+        "basis": "cost",
+        "nodes": [
+          {
+            "key": "price",
+            "label": "現價",
+            "price": 207.5,
+            "relative_pct": 1.2195121951219523,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "cost",
+            "label": "成本",
+            "price": 205.0,
+            "relative_pct": 0.0,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "ma5",
+            "label": "五日線",
+            "price": 198.7,
+            "relative_pct": -3.07317073170732,
+            "icon": "axe",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "entry_low",
+            "label": "進場低",
+            "price": 196.0,
+            "relative_pct": -4.390243902439028,
+            "icon": "",
+            "direction": null,
+            "date": "2026-12-30"
+          },
+          {
+            "key": "ma10",
+            "label": "十日線",
+            "price": 193.50000000000009,
+            "relative_pct": -5.609756097560936,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "loss",
+            "label": "停損",
+            "price": 190.64999999999998,
+            "relative_pct": -7.000000000000006,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "last_week",
+            "label": "週收",
+            "price": 188.5,
+            "relative_pct": -8.048780487804875,
+            "icon": "",
+            "direction": null,
+            "date": "2026-12-21"
+          },
+          {
+            "key": "ma20",
+            "label": "月線",
+            "price": 181.40000000000003,
+            "relative_pct": -11.512195121951208,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          }
+        ],
+        "missing": [],
+        "source": "S1"
+      },
+      "technical_commentary": {
+        "moving_average": "均線多頭排列，五日線、十日線、月線上彎，五日線與十日線間距較前日擴大，成本在均線上方，現價高於各均線，現價若回落4.24%至五日線，相對成本估計損益-3.07%。",
+        "macd": "日線多方動能增強；週線暫估翻紅；月線暫估多方動能增強。已完成期：月向下。"
+      },
       "alert_level": "none",
       "data_quality": {
         "trade_close_pending": false,
@@ -2190,7 +2368,12 @@
         "history_extrema_complete": true,
         "profit_giveback_pp": 4.6052631578947345,
         "day_verified_low_return_pct": -5.592105263157898,
-        "day_low_return_lower_bound_pct": -5.592105263157898
+        "day_low_return_lower_bound_pct": -5.592105263157898,
+        "entry_bar": {
+          "date": "2026-12-29",
+          "low": 1470.0,
+          "source": "completed_daily_bar"
+        }
       },
       "buy_history": [
         {
@@ -2556,7 +2739,7 @@
             "delta": null,
             "advice": "目前 T+2，損益介於 ±2%，短線動能不足，建議出清並選擇其他標的。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "danger",
             "status_reason": "已確認，請依原策略評語檢視。",
@@ -2572,7 +2755,7 @@
             "delta": 7.657894736842102,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2588,7 +2771,7 @@
             "delta": 1.4078947368421018,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2604,7 +2787,7 @@
             "delta": 17.000000000002274,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2622,7 +2805,7 @@
             "delta": 17.000000000002274,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2638,7 +2821,7 @@
             "delta": -20.499999999999318,
             "advice": "若採 10 日線防守，已達出場參考。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "danger",
             "status_reason": "已確認，請依原策略評語檢視。",
@@ -2654,7 +2837,7 @@
             "delta": -20.0,
             "advice": "暫估：現價低於上週收盤，留意週收盤轉弱。",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "warning",
             "status_reason": "暫估條件成立。",
@@ -2670,7 +2853,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "not_applicable",
             "status_reason": "建倉當週不採計建倉前兩週的趨勢。",
@@ -2686,7 +2869,7 @@
             "delta": -9.736842105263165,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "info",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -2702,7 +2885,7 @@
             "delta": -1.078870498263651,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達週 MACD 門檻 15%。",
@@ -2718,7 +2901,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "not_applicable",
             "status_reason": "建倉當週不採計建倉前兩週的趨勢。",
@@ -2734,7 +2917,7 @@
             "delta": -9.539473684210378,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2750,7 +2933,7 @@
             "delta": -10.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2766,7 +2949,7 @@
             "delta": -10.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -2797,6 +2980,90 @@
           "text": "暫估：現價低於上週收盤，留意週收盤轉弱。"
         }
       ],
+      "price_map": {
+        "version": "1.0",
+        "basis": "cost",
+        "nodes": [
+          {
+            "key": "ma10",
+            "label": "十日線",
+            "price": 1550.4999999999993,
+            "relative_pct": 2.006578947368376,
+            "icon": "axe",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "last_week",
+            "label": "週收",
+            "price": 1550.0,
+            "relative_pct": 1.9736842105263053,
+            "icon": "axe",
+            "direction": null,
+            "date": "2026-12-21"
+          },
+          {
+            "key": "ma20",
+            "label": "月線",
+            "price": 1539.999999999999,
+            "relative_pct": 1.315789473684159,
+            "icon": "axe",
+            "direction": "down",
+            "date": null
+          },
+          {
+            "key": "price",
+            "label": "現價",
+            "price": 1530.0,
+            "relative_pct": 0.6578947368421018,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "cost",
+            "label": "成本",
+            "price": 1520.0,
+            "relative_pct": 0.0,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "ma5",
+            "label": "五日線",
+            "price": 1512.9999999999977,
+            "relative_pct": -0.4605263157896222,
+            "icon": "axe",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "entry_low",
+            "label": "進場低",
+            "price": 1470.0,
+            "relative_pct": -3.289473684210531,
+            "icon": "",
+            "direction": null,
+            "date": "2026-12-29"
+          },
+          {
+            "key": "loss",
+            "label": "停損",
+            "price": 1413.6,
+            "relative_pct": -7.000000000000006,
+            "icon": "",
+            "direction": null,
+            "date": null
+          }
+        ],
+        "missing": [],
+        "source": "S1"
+      },
+      "technical_commentary": {
+        "moving_average": "均線交錯或重合，五日線、十日線上彎，月線下彎，五日線與十日線間距較前日擴大，成本在均線區間內，現價低於十日線、月線、週收，現價若回落1.11%至五日線，相對成本估計損益-0.46%。",
+        "macd": "日線空方動能減弱，仍在零軸下；週、月線暫估多方動能減弱。已完成期：月向上。"
+      },
       "alert_level": "danger",
       "data_quality": {
         "trade_close_pending": false,
@@ -2841,7 +3108,12 @@
         "history_extrema_complete": true,
         "profit_giveback_pp": 1.9480519480519431,
         "day_verified_low_return_pct": -0.3896103896103842,
-        "day_low_return_lower_bound_pct": -0.3896103896103842
+        "day_low_return_lower_bound_pct": -0.3896103896103842,
+        "entry_bar": {
+          "date": "2026-12-30",
+          "low": 3730.0,
+          "source": "completed_daily_bar"
+        }
       },
       "buy_history": [
         {
@@ -3207,7 +3479,7 @@
             "delta": -2.0129870129870175,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3223,7 +3495,7 @@
             "delta": 116.58333333333667,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3242,7 +3514,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "observation_text": "符合",
             "condition_kind": "add_watch",
             "status": "not_applicable",
@@ -3259,7 +3531,7 @@
             "delta": -9.987012987012982,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3275,7 +3547,7 @@
             "delta": 1.1479591836734748,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3291,7 +3563,7 @@
             "delta": -9.987012987012982,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3307,7 +3579,7 @@
             "delta": 305.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3323,7 +3595,7 @@
             "delta": -9.987012987012982,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3341,7 +3613,7 @@
             "delta": 7.601361386900749,
             "advice": "",
             "effective_period": "2026-12-01",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -3357,7 +3629,7 @@
             "delta": 13.726689375420449,
             "advice": "",
             "effective_period": "2026-11-01",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "safe",
             "status_reason": "此項防禦已啟動，目前未見該項風險。",
@@ -3375,7 +3647,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "info",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3393,7 +3665,7 @@
             "delta": -264.9999999999927,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -3409,7 +3681,7 @@
             "delta": -212.75000000000364,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -3425,7 +3697,7 @@
             "delta": -160.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -3441,7 +3713,7 @@
             "delta": -460.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -3450,6 +3722,72 @@
         }
       },
       "strategy_advice": [],
+      "price_map": {
+        "version": "1.0",
+        "basis": "cost",
+        "nodes": [
+          {
+            "key": "ma20",
+            "label": "月線",
+            "price": 4177.750000000004,
+            "relative_pct": 8.512987012987105,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "price",
+            "label": "現價",
+            "price": 3965.0,
+            "relative_pct": 2.9870129870129825,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "cost",
+            "label": "成本",
+            "price": 3850.0,
+            "relative_pct": 0.0,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "ma60",
+            "label": "季線",
+            "price": 3848.4166666666633,
+            "relative_pct": -0.041125541125630605,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "ma120",
+            "label": "半年線",
+            "price": 3776.4961666666672,
+            "relative_pct": -1.9091904761904588,
+            "icon": "",
+            "direction": "down",
+            "date": null
+          },
+          {
+            "key": "add",
+            "label": "回跌",
+            "price": 3580.4999999999995,
+            "relative_pct": -7.000000000000018,
+            "icon": "bag",
+            "direction": null,
+            "date": null
+          }
+        ],
+        "missing": [],
+        "source": "L2"
+      },
+      "technical_commentary": {
+        "moving_average": "均線多頭排列，月線、季線上彎，半年線下彎，月線與季線間距較前日收斂，成本在均線區間內，現價低於月線，現價若回落2.94%至季線，相對成本估計損益-0.04%。",
+        "macd": "月線暫估空方動能減弱，仍在零軸下；週線暫估多方動能減弱；日線空方動能減弱，仍在零軸下。已完成期：月向上、週向上。"
+      },
       "alert_level": "none",
       "data_quality": {
         "trade_close_pending": false,
@@ -3494,7 +3832,12 @@
         "history_extrema_complete": true,
         "profit_giveback_pp": 5.2588085120537595,
         "day_verified_low_return_pct": 4.023184452778716,
-        "day_low_return_lower_bound_pct": 4.023184452778716
+        "day_low_return_lower_bound_pct": 4.023184452778716,
+        "entry_bar": {
+          "date": "2026-11-27",
+          "low": 649.0,
+          "source": "completed_daily_bar"
+        }
       },
       "buy_history": [
         {
@@ -3874,7 +4217,7 @@
             "delta": 1.6314353903852652,
             "advice": "目前獲利超過門檻，暫停加碼。",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "observation_text": "暫停加碼",
             "condition_kind": "add_watch",
             "status": "not_applicable",
@@ -3891,7 +4234,7 @@
             "delta": -70.28333333333387,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "observation_text": "符合",
             "condition_kind": "add_watch",
             "status": "not_applicable",
@@ -3911,7 +4254,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "observation_text": "符合",
             "condition_kind": "add_watch",
             "status": "not_applicable",
@@ -3928,7 +4271,7 @@
             "delta": -23.220735785953178,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3944,7 +4287,7 @@
             "delta": 0.8708272859216271,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3960,7 +4303,7 @@
             "delta": -23.220735785953178,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3976,7 +4319,7 @@
             "delta": 57.0,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -3992,7 +4335,7 @@
             "delta": -23.220735785953178,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "add_watch",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -4010,7 +4353,7 @@
             "delta": -8.626113966615975,
             "advice": "暫估：月中 MACD 轉弱，暫停加碼。",
             "effective_period": "2026-12-01",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "warning",
             "status_reason": "暫估條件成立。",
@@ -4026,7 +4369,7 @@
             "delta": -17.77598712442594,
             "advice": "月 MACD 已確認轉弱，建議出清。",
             "effective_period": "2026-11-01",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "danger",
             "status_reason": "已確認，請依原策略評語檢視。",
@@ -4044,7 +4387,7 @@
             "delta": null,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "info",
             "status": "inactive",
             "status_reason": "本項條件尚未成立。",
@@ -4062,7 +4405,7 @@
             "delta": 22.699999999998568,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -4078,7 +4421,7 @@
             "delta": 35.04999999999961,
             "advice": "",
             "effective_period": "2026-12-31",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -4094,7 +4437,7 @@
             "delta": 36.0,
             "advice": "",
             "effective_period": "2026-12-28",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -4110,7 +4453,7 @@
             "delta": 0.0,
             "advice": "",
             "effective_period": "2026-12-21",
-            "evaluated_at": "2027-01-02T14:48:04+08:00",
+            "evaluated_at": "2027-01-02T20:11:02+08:00",
             "condition_kind": "defense",
             "status": "inactive",
             "status_reason": "歷史最高獲利未達 20%。",
@@ -4141,6 +4484,63 @@
           "text": "目前獲利超過門檻，暫停加碼。"
         }
       ],
+      "price_map": {
+        "version": "1.0",
+        "basis": "cost",
+        "nodes": [
+          {
+            "key": "ma120",
+            "label": "半年線",
+            "price": 904.7908333333344,
+            "relative_pct": 38.81891408114573,
+            "icon": "",
+            "direction": "down",
+            "date": null
+          },
+          {
+            "key": "ma60",
+            "label": "季線",
+            "price": 765.2833333333339,
+            "relative_pct": 17.414763041254755,
+            "icon": "",
+            "direction": "down",
+            "date": null
+          },
+          {
+            "key": "price",
+            "label": "現價",
+            "price": 695.0,
+            "relative_pct": 6.631435390385265,
+            "icon": "",
+            "direction": null,
+            "date": null
+          },
+          {
+            "key": "ma20",
+            "label": "月線",
+            "price": 659.9500000000004,
+            "relative_pct": 1.2538356631435876,
+            "icon": "",
+            "direction": "up",
+            "date": null
+          },
+          {
+            "key": "cost",
+            "label": "成本",
+            "price": 651.7777777777778,
+            "relative_pct": 0.0,
+            "icon": "",
+            "direction": null,
+            "date": null
+          }
+        ],
+        "missing": [],
+        "source": "L2"
+      },
+      "technical_commentary": {
+        "moving_average": "均線空頭排列，月線上彎，季線、半年線下彎，月線與季線間距較前日收斂，成本在均線下方，現價低於季線、半年線，現價若回落5.04%至月線，相對成本估計損益+1.25%。",
+        "macd": "月線暫估空方動能增強；週線暫估空方動能減弱，仍在零軸下；日線多方動能增強。已完成期：月向下、週向上。"
+      },
       "alert_level": "danger",
       "data_quality": {
         "trade_close_pending": false,
